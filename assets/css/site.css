@@ -947,3 +947,7 @@ html[lang="ar"] .brand-name{direction:ltr;unicode-bidi:isolate}
   .lt{font-size:10.5px}
   .nav-toggle{padding:7px 10px;font-size:.85rem}
 }
+
+/* hero floats: abstract artwork, contained below header */
+.hero{overflow:hidden}.float-l{top:16%;left:-10%}.float-r{bottom:2%;right:-10%;transform:scaleX(-1)}
+@media(max-width:640px){.float{opacity:.22}.float-l{top:12%;width:56vw}.float-r{width:52vw}}
