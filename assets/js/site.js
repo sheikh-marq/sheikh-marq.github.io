@@ -335,4 +335,19 @@
   }
   setYear();
   document.addEventListener("sm-langchange", setYear);
+
+  /* Claude design: hero line reveal, mouse glow, nav shrink on scroll */
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () { document.documentElement.classList.add("ready"); });
+  });
+  var header = document.querySelector(".site-header");
+  function navState() { if (header) header.classList.toggle("scrolled", window.scrollY > 40); }
+  window.addEventListener("scroll", navState, { passive: true }); navState();
+  var hero = document.querySelector(".hero"), glow = document.querySelector(".hero .glow");
+  if (hero && glow && !reduce) {
+    hero.addEventListener("pointermove", function (e) {
+      var r = hero.getBoundingClientRect();
+      glow.style.transform = "translate(" + (e.clientX - r.left) + "px," + (e.clientY - r.top) + "px)";
+    });
+  }
 })();

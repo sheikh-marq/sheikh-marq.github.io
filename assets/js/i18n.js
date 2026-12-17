@@ -334,7 +334,8 @@
  "cat.posters": "البوسترات",
  "cat.print-work": "أعمال الطباعة",
  "cat.website-design": "تصميم المواقع",
- "cat.ai-assisted-visuals": "صور بمساعدة الذكاء الاصطناعي"
+ "cat.ai-assisted-visuals": "صور بمساعدة الذكاء الاصطناعي",
+ "statement.title": "تصميم يتذكّره الناس، <em>وسبب واضح</em> وراء كل اختيار."
 };
   var root = document.documentElement;
   var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
