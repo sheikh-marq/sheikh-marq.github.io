@@ -882,3 +882,68 @@ html[dir="rtl"] .float-r{right:auto;left:-6%}
 }
 .folder-logo{width:54px;height:54px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.65);
   box-shadow:0 0 0 3px rgba(255,255,255,.18),0 10px 26px rgba(0,0,0,.4);margin-bottom:6px}
+
+/* ===== Verified live-issue fixes (2026-12-17) ===== */
+/* 1. No numbered labels anywhere: service/process markers are ✦ only.
+   (Source scan is clean; asset URLs are cache-busted so no stale
+   pre-redesign stylesheet with numbered rows can be served.) */
+.svc::before,.step::before{content:"\2726"}
+
+/* 2. Stray overlay fragment: grain sat above the fixed header
+   (z 90 > 70) with mix-blend, and transformed/filtered cards in
+   scrolling tracks could repaint outside their section in mobile
+   Chromium. Grain now sits below the header like the Claude design,
+   and track/folder sections clip their own paint. */
+.noise{z-index:60}
+.folder-section,.recent-section,.feed-section,.statement{overflow-x:clip}
+.recent-track{contain:paint}
+.recent-track .project-card{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.folder-cards{contain:paint;padding:8px 4px}
+.site-header{isolation:isolate}
+
+/* 3. Arabic hero: Latin name stays LTR and Playfair in RTL mode */
+h1.big{direction:ltr;unicode-bidi:isolate}
+h1.big .line,h1.big .line>span{direction:ltr;unicode-bidi:isolate}
+html[lang="ar"] h1.big,html[lang="ar"] h1.big .line>span{
+  font-family:'Playfair Display',Georgia,serif;font-weight:500;letter-spacing:-.03em;line-height:1.02}
+html[lang="ar"] .brand-name{direction:ltr;unicode-bidi:isolate}
+
+/* 4. Folder fan contained at narrow widths */
+.folder-graphic{width:min(430px,84vw)}
+.folder-peek{left:8%;right:8%}
+.category-card{min-width:0}
+@media (max-width:560px){
+  .folder-graphic{width:min(360px,82vw);height:240px}
+  .folder-peek{left:10%;right:10%}
+  .folder-peek span{width:32%;margin:0 -7%}
+  .folder-peek span:nth-child(1){transform:rotate(-4deg) translateY(14px)}
+  .folder-peek span:nth-child(4){transform:rotate(4deg) translateY(16px)}
+  .folder-wrap:hover .folder-peek span,.folder-wrap.open .folder-peek span,
+  .folder-wrap:focus-within .folder-peek span{transform:rotate(0) translateY(-26px)}
+  .folder-front .folder-title{font-size:1.55rem}
+  .folder-cards{gap:.9rem}
+  .category-card{padding:22px}
+}
+
+/* 5. Header wordmark on one line at 360-443px, toggles stay usable */
+.brand{flex:none}
+.brand-name{white-space:nowrap}
+@media (max-width:560px){
+  .site-header .wrap{padding:0 14px}
+  .header-inner{gap:8px}
+  .brand{gap:8px}
+  .brand-logo{width:36px;height:36px}
+  .brand-name{font-size:1.12rem}
+  .header-tools{gap:6px}
+  .lt{font-size:11px}
+  .nav-toggle{padding:8px 13px;font-size:.9rem}
+}
+@media (max-width:400px){
+  .site-header .wrap{padding:0 10px}
+  .header-inner{gap:6px}
+  .brand{gap:6px}
+  .brand-logo{width:32px;height:32px}
+  .brand-name{font-size:1rem}
+  .lt{font-size:10.5px}
+  .nav-toggle{padding:7px 10px;font-size:.85rem}
+}
