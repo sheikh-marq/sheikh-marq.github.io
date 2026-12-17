@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>Design services | Sheikh Marq</title>
 <meta name="description" content="Design services by Sheikh Marq: logo design, brand identity, social media design, posters and print, AI-assisted design, and website design with SEO. Clear deliverables and a simple four-stage process.">
 <link rel="canonical" href="https://sheikh-marq.github.io/services/">
@@ -35,78 +42,85 @@
 </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href=".././" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././">Home</a></li><li><a href="../about/">About</a></li><li><a href="../work/">Work</a></li><li><a href="../services/" aria-current="page">Services</a></li><li><a href="../articles/">Articles</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././" data-i18n="home.8cf04a">Home</a></li><li><a href="../about/" data-i18n="about.8f7f4c">About</a></li><li><a href="../work/" data-i18n="work.0f9263">Work</a></li><li><a href="../services/" aria-current="page" data-i18n="services.992a0f">Services</a></li><li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li><li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li><li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
 <section class="page-hero"><div class="wrap">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././">Home</a> / <span aria-current="page">Services</span></nav>
-<p class="eyebrow">Services</p>
-<h1>Design services</h1>
-<p class="lead">Six services covering the visual side of a business, from the first logo to the social content and website that carry it. Each one is scoped clearly before work starts, so you know what will be delivered.</p>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././" data-i18n="home.8cf04a">Home</a> / <span aria-current="page" data-i18n="services.992a0f">Services</span></nav>
+<p class="eyebrow" data-i18n="services.992a0f">Services</p>
+<h1 class="shiny" data-i18n="design.services.3e9d73">Design services</h1>
+<p class="lead" data-i18n="six.services.covering.the.visual.side.of.a.66d662">Six services covering the visual side of a business, from the first logo to the social content and website that carry it. Each one is scoped clearly before work starts, so you know what will be delivered.</p>
 </div></section>
-<section><div class="wrap"><div class="grid grid-2"><article class="card" id="logo-design"><h3>Logo design</h3><p>A mark built to work everywhere it has to live: signage, packaging, social profiles and small print.</p>
-<p><strong>What you receive</strong></p><ul class="check-list"><li>Primary logo and clear variations for light and dark backgrounds</li><li>Files for print and screen, including vector source files</li><li>Simple usage notes so the mark is never stretched or recoloured by accident</li></ul>
-<a href="../contact/">Ask about logo design</a></article><article class="card" id="brand-identity"><h3>Brand identity</h3><p>The full visual system around the logo, so every touchpoint looks like it came from the same business.</p>
-<p><strong>What you receive</strong></p><ul class="check-list"><li>Logo suite, colour palette and typography choices</li><li>Layout rules for documents, social posts and packaging</li><li>A short brand guide your team can actually follow</li></ul>
-<a href="../contact/">Ask about brand identity</a></article><article class="card" id="social-media-design"><h3>Social media design</h3><p>Post, carousel and story designs built as a system, not one-off pictures that drift apart over time.</p>
-<p><strong>What you receive</strong></p><ul class="check-list"><li>Reusable templates for regular content</li><li>Carousel and campaign designs in English, Arabic, or both</li><li>A consistent look across Instagram and other platforms</li></ul>
-<a href="../contact/">Ask about social media design</a></article><article class="card" id="posters-print"><h3>Posters and print</h3><p>Posters, brochures, company profiles, cards and letterheads, designed with print production in mind.</p>
-<p><strong>What you receive</strong></p><ul class="check-list"><li>Poster and campaign artwork with a clear single idea</li><li>Brochures and company profiles with careful editorial layout</li><li>Print-ready files with correct size, bleed and colour settings</li></ul>
-<a href="../contact/">Ask about posters and print</a></article><article class="card" id="ai-assisted-design"><h3>AI-assisted design</h3><p>AI image generation used with direction and judgement, then finished by hand so the details are right.</p>
-<p><strong>What you receive</strong></p><ul class="check-list"><li>Concept scenes generated to a detailed written brief</li><li>Manual compositing, correction and text added afterwards</li><li>Editorial style visuals for campaigns and social content</li></ul>
-<a href="../contact/">Ask about ai-assisted design</a></article><article class="card" id="website-seo"><h3>Website design and SEO</h3><p>Clean, fast websites that explain what you do clearly, for visitors and for search engines.</p>
-<p><strong>What you receive</strong></p><ul class="check-list"><li>Page design that guides visitors to the right information</li><li>Search basics done properly: titles, descriptions, sitemap and structured data</li><li>Content structure that AI search tools can read and quote</li></ul>
-<a href="../contact/">Ask about website design and seo</a></article></div></div></section>
+<section><div class="wrap"><div class="grid grid-2"><article class="card service-card" id="logo-design"><h3 data-i18n="logo.design.967b8e">Logo design</h3><p data-i18n="a.mark.built.to.work.everywhere.it.has.to.0e48bb">A mark built to work everywhere it has to live: signage, packaging, social profiles and small print.</p>
+<p><strong data-i18n="what.you.receive.90998f">What you receive</strong></p><ul class="check-list"><li data-i18n="svc.li1">Primary logo and clear variations for light and dark backgrounds</li><li data-i18n="svc.li2">Files for print and screen, including vector source files</li><li data-i18n="svc.li3">Simple usage notes so the mark is never stretched or recoloured by accident</li></ul>
+<a href="../contact/" data-i18n="ask.about.logo.design.a600d6">Ask about logo design</a></article><article class="card service-card" id="brand-identity"><h3 data-i18n="brand.identity.07a6cf">Brand identity</h3><p data-i18n="the.full.visual.system.around.the.logo.so.a6d4fc">The full visual system around the logo, so every touchpoint looks like it came from the same business.</p>
+<p><strong data-i18n="what.you.receive.90998f">What you receive</strong></p><ul class="check-list"><li data-i18n="svc.li4">Logo suite, colour palette and typography choices</li><li data-i18n="svc.li5">Layout rules for documents, social posts and packaging</li><li data-i18n="svc.li6">A short brand guide your team can actually follow</li></ul>
+<a href="../contact/" data-i18n="ask.about.brand.identity.6c1670">Ask about brand identity</a></article><article class="card service-card" id="social-media-design"><h3 data-i18n="social.media.design.b26e3d">Social media design</h3><p data-i18n="post.carousel.and.story.designs.built.as.a.64dec1">Post, carousel and story designs built as a system, not one-off pictures that drift apart over time.</p>
+<p><strong data-i18n="what.you.receive.90998f">What you receive</strong></p><ul class="check-list"><li data-i18n="svc.li7">Reusable templates for regular content</li><li data-i18n="svc.li8">Carousel and campaign designs in English, Arabic, or both</li><li data-i18n="svc.li9">A consistent look across Instagram and other platforms</li></ul>
+<a href="../contact/" data-i18n="ask.about.social.media.design.e3361b">Ask about social media design</a></article><article class="card service-card" id="posters-print"><h3 data-i18n="posters.and.print.57120b">Posters and print</h3><p data-i18n="posters.brochures.company.profiles.cards.a.92c4e2">Posters, brochures, company profiles, cards and letterheads, designed with print production in mind.</p>
+<p><strong data-i18n="what.you.receive.90998f">What you receive</strong></p><ul class="check-list"><li data-i18n="svc.li10">Poster and campaign artwork with a clear single idea</li><li data-i18n="svc.li11">Brochures and company profiles with careful editorial layout</li><li data-i18n="svc.li12">Print-ready files with correct size, bleed and colour settings</li></ul>
+<a href="../contact/" data-i18n="ask.about.posters.and.print.7de5bf">Ask about posters and print</a></article><article class="card service-card" id="ai-assisted-design"><h3 data-i18n="ai.assisted.design.53f9c6">AI-assisted design</h3><p data-i18n="ai.image.generation.used.with.direction.an.c8ea74">AI image generation used with direction and judgement, then finished by hand so the details are right.</p>
+<p><strong data-i18n="what.you.receive.90998f">What you receive</strong></p><ul class="check-list"><li data-i18n="svc.li13">Concept scenes generated to a detailed written brief</li><li data-i18n="svc.li14">Manual compositing, correction and text added afterwards</li><li data-i18n="svc.li15">Editorial style visuals for campaigns and social content</li></ul>
+<a href="../contact/" data-i18n="ask.about.ai.assisted.design.bb99c9">Ask about ai-assisted design</a></article><article class="card service-card" id="website-seo"><h3 data-i18n="website.design.and.seo.5aaa6c">Website design and SEO</h3><p data-i18n="clean.fast.websites.that.explain.what.you.e55ac4">Clean, fast websites that explain what you do clearly, for visitors and for search engines.</p>
+<p><strong data-i18n="what.you.receive.90998f">What you receive</strong></p><ul class="check-list"><li data-i18n="svc.li16">Page design that guides visitors to the right information</li><li data-i18n="svc.li17">Search basics done properly: titles, descriptions, sitemap and structured data</li><li data-i18n="svc.li18">Content structure that AI search tools can read and quote</li></ul>
+<a href="../contact/" data-i18n="ask.about.website.design.and.seo.faad94">Ask about website design and seo</a></article></div></div></section>
 <section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Process</p>
-<h2>How a project runs</h2>
-<p class="muted">The same four stages apply to every service, scaled to the size of the job.</p></div>
+<div class="section-head"><p class="eyebrow" data-i18n="process.b6ec7a">Process</p>
+<h2 data-i18n="how.a.project.runs.df4564">How a project runs</h2>
+<p class="muted" data-i18n="the.same.four.stages.apply.to.every.servic.faa241">The same four stages apply to every service, scaled to the size of the job.</p></div>
 <div class="process">
-<article class="card"><h3>Talk</h3><p>We discuss what you need, who it is for, what already exists, and your timeline. If something is not needed, I will say so.</p></article>
-<article class="card"><h3>Direction</h3><p>The visual route is agreed before detailed design: references, colour and type direction, and the deliverables list.</p></article>
-<article class="card"><h3>Design</h3><p>Design work with feedback at sensible points, so changes happen while they are still cheap to make.</p></article>
-<article class="card"><h3>Handover</h3><p>Organised final files for print, screen and social use, with short usage notes where they help.</p></article>
+<article class="card service-card"><h3 data-i18n="talk.d7663f">Talk</h3><p data-i18n="proc.talk">We discuss what you need, who it is for, what already exists, and your timeline. If something is not needed, I will say so.</p></article>
+<article class="card service-card"><h3 data-i18n="direction.02674a">Direction</h3><p data-i18n="proc.dir">The visual route is agreed before detailed design: references, colour and type direction, and the deliverables list.</p></article>
+<article class="card service-card"><h3 data-i18n="design.1afa74">Design</h3><p data-i18n="proc.design">Design work with feedback at sensible points, so changes happen while they are still cheap to make.</p></article>
+<article class="card service-card"><h3 data-i18n="handover.7dd4da">Handover</h3><p data-i18n="proc.hand">Organised final files for print, screen and social use, with short usage notes where they help.</p></article>
 </div>
 </div></section>
 <section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Before we start</p>
-<h2>What helps a project go well</h2></div>
+<div class="section-head"><p class="eyebrow" data-i18n="before.we.start.00cb30">Before we start</p>
+<h2 data-i18n="what.helps.a.project.go.well.8a0754">What helps a project go well</h2></div>
 <ul class="check-list">
-<li>A short description of your business and who your customers are</li>
-<li>Any existing logo, brand files or examples you like</li>
-<li>The final text for posters, profiles or pages, or a note that copy help is needed</li>
-<li>Your deadline and where the design will be used</li>
+<li data-i18n="before.1">A short description of your business and who your customers are</li>
+<li data-i18n="before.2">Any existing logo, brand files or examples you like</li>
+<li data-i18n="before.3">The final text for posters, profiles or pages, or a note that copy help is needed</li>
+<li data-i18n="before.4">Your deadline and where the design will be used</li>
 </ul>
-<p class="muted">Not sure which service fits? Describe the problem on the contact page and I will point you to the right one. The <a href="../articles/how-to-choose-a-graphic-designer.html">guide to choosing a graphic designer</a> may also help.</p>
+<p class="muted" data-i18n="before.note">Not sure which service fits? Describe the problem on the contact page and I will point you to the right one. The guide to choosing a graphic designer may also help.</p>
 </div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Have a project in mind?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="../contact/">Get in touch</a>
-<a class="btn btn-ghost" href="../work/">See the work</a></div>
+<h2 data-i18n="have.a.project.in.mind.c8cde2">Have a project in mind?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="../contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="../work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="../about/">About</a></li>
-<li><a href="../work/">Work</a></li>
-<li><a href="../services/">Services</a></li>
-<li><a href="../articles/">Articles</a></li>
-<li><a href="../faq/">FAQ</a></li>
-<li><a href="../contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="../about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="../work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="../services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -116,8 +130,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="../assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/site.js"></script>
 </body></html>

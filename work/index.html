@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>Work | Sheikh Marq design galleries by category</title>
 <meta name="description" content="Selected design work by Sheikh Marq, grouped into logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals, with recent projects collected in one place.">
 <link rel="canonical" href="https://sheikh-marq.github.io/work/">
@@ -35,75 +42,83 @@
 </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href=".././" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././">Home</a></li><li><a href="../about/">About</a></li><li><a href="../work/" aria-current="page">Work</a></li><li><a href="../services/">Services</a></li><li><a href="../articles/">Articles</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././" data-i18n="home.8cf04a">Home</a></li><li><a href="../about/" data-i18n="about.8f7f4c">About</a></li><li><a href="../work/" aria-current="page" data-i18n="work.0f9263">Work</a></li><li><a href="../services/" data-i18n="services.992a0f">Services</a></li><li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li><li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li><li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
 <section class="page-hero"><div class="wrap">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././">Home</a> / <span aria-current="page">Work</span></nav>
-<p class="eyebrow">Work</p>
-<h1>Work by category</h1>
-<p class="lead">Every category has its own gallery page, so you can go straight to the kind of work you are considering. Recent projects from all categories are collected below the categories.</p>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././" data-i18n="home.8cf04a">Home</a> / <span aria-current="page" data-i18n="work.0f9263">Work</span></nav>
+<p class="eyebrow" data-i18n="work.0f9263">Work</p>
+<h1 class="shiny" data-i18n="work.by.category.a7d1e8">Work by category</h1>
+<p class="lead" data-i18n="every.category.has.its.own.gallery.page.so.e14411">Every category has its own gallery page, so you can go straight to the kind of work you are considering. Recent projects from all categories are collected below the categories.</p>
 </div></section>
 <section><div class="wrap">
-<div class="folder-cards" style="visibility:visible;opacity:1;max-height:none;margin-top:0"><a class="category-card static" href="../work/logo-design/">
-<h3>Logo design</h3><p>Marks that stay clear at any size, from a shop sign to a phone screen.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the logo design gallery</span></a><a class="category-card static" href="../work/brand-identity/">
-<h3>Brand identity</h3><p>Logo, colour, type and layout rules that make a business look like itself everywhere.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the brand identity gallery</span></a><a class="category-card static" href="../work/social-media-design/">
-<h3>Social media design</h3><p>Post and carousel systems that keep a feed recognisable week after week.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ae.svg" alt="Adobe After Effects" title="Adobe After Effects" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the social media design gallery</span></a><a class="category-card static" href="../work/posters/">
-<h3>Posters</h3><p>Campaign and service posters with one clear idea and room for the message to land.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the posters gallery</span></a><a class="category-card static" href="../work/print-work/">
-<h3>Print work</h3><p>Brochures, company profiles, cards and letterheads prepared properly for print.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="../assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the print work gallery</span></a><a class="category-card static" href="../work/website-design/">
-<h3>Website design</h3><p>Clean, fast websites designed around what visitors need to find and do.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="../assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/html.svg" alt="HTML" title="HTML" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/css.svg" alt="CSS" title="CSS" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the website design gallery</span></a><a class="category-card static" href="../work/ai-assisted-visuals/">
-<h3>AI-assisted visuals</h3><p>AI-generated scenes directed carefully, then finished by hand so details stay right.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ai-tool.svg" alt="AI image tools" title="AI image tools" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the ai-assisted visuals gallery</span></a></div>
+<div class="folder-cards" style="visibility:visible;opacity:1;max-height:none;margin-top:0"><a class="category-card static" href="../work/logo-design/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 9-7 9-7-9z"/><circle cx="12" cy="12" r="2.6"/></svg>
+<h3 data-i18n="logo.design.967b8e">Logo design</h3><p data-i18n="marks.that.stay.clear.at.any.size.from.a.s.2df058">Marks that stay clear at any size, from a shop sign to a phone screen.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.logo.design.gallery.c81105">Open the logo design gallery</span></a><a class="category-card static" href="../work/brand-identity/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 12h16M12 4v16"/></svg>
+<h3 data-i18n="brand.identity.07a6cf">Brand identity</h3><p data-i18n="logo.colour.type.and.layout.rules.that.mak.02e8f1">Logo, colour, type and layout rules that make a business look like itself everywhere.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.brand.identity.gallery.408c0b">Open the brand identity gallery</span></a><a class="category-card static" href="../work/social-media-design/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="13" rx="3"/><path d="M8 6V5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-1"/></svg>
+<h3 data-i18n="social.media.design.b26e3d">Social media design</h3><p data-i18n="post.and.carousel.systems.that.keep.a.feed.d390f5">Post and carousel systems that keep a feed recognisable week after week.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ae.svg" alt="Adobe After Effects" title="Adobe After Effects" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.social.media.design.gallery.df459d">Open the social media design gallery</span></a><a class="category-card static" href="../work/posters/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg>
+<h3 data-i18n="posters.d695e0">Posters</h3><p data-i18n="campaign.and.service.posters.with.one.clea.0ae979">Campaign and service posters with one clear idea and room for the message to land.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.posters.gallery.9e438c">Open the posters gallery</span></a><a class="category-card static" href="../work/print-work/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13h10v8H7z"/></svg>
+<h3 data-i18n="print.work.7cd923">Print work</h3><p data-i18n="brochures.company.profiles.cards.and.lette.d35c49">Brochures, company profiles, cards and letterheads prepared properly for print.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="../assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.print.work.gallery.42b08c">Open the print work gallery</span></a><a class="category-card static" href="../work/website-design/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M6.5 7h.01M9.5 7h.01"/></svg>
+<h3 data-i18n="website.design.6e3788">Website design</h3><p data-i18n="clean.fast.websites.designed.around.what.v.5fcbe4">Clean, fast websites designed around what visitors need to find and do.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="../assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/html.svg" alt="HTML" title="HTML" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/css.svg" alt="CSS" title="CSS" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.website.design.gallery.118531">Open the website design gallery</span></a><a class="category-card static" href="../work/ai-assisted-visuals/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
+<h3 data-i18n="ai.assisted.visuals.2ffab0">AI-assisted visuals</h3><p data-i18n="ai.generated.scenes.directed.carefully.the.b6b685">AI-generated scenes directed carefully, then finished by hand so details stay right.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="../assets/img/tools/ai-tool.svg" alt="AI image tools" title="AI image tools" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.ai.assisted.visuals.gallery.cc08d5">Open the ai-assisted visuals gallery</span></a></div>
 </div></section>
 <section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Recent projects</p>
-<h2>Latest across all categories</h2></div>
-<div class="grid grid-3" data-projects="recent"></div>
+<div class="section-head"><p class="eyebrow" data-i18n="recent.projects.486c34">Recent projects</p>
+<h2 data-i18n="latest.across.all.categories.136e93">Latest across all categories</h2></div>
+<div class="recent-track" data-projects="recent" data-limit="7" tabindex="0" role="region" aria-label="Recent projects by category"></div>
+<p class="track-hint muted" data-i18n="recent.hint">Scroll or drag sideways. The slide in the centre lights up.</p>
 </div></section>
 <section><div class="wrap">
-<div class="section-head"><p class="eyebrow">More places</p>
-<h2>See more work elsewhere</h2>
-<p class="muted">This site holds selected pieces. Fuller sets live on these profiles.</p></div>
+<div class="section-head"><p class="eyebrow" data-i18n="more.places.cb18c5">More places</p>
+<h2 data-i18n="see.more.work.elsewhere.6f1c92">See more work elsewhere</h2>
+<p class="muted" data-i18n="this.site.holds.selected.pieces.fuller.set.385349">This site holds selected pieces. Fuller sets live on these profiles.</p></div>
 <div class="grid grid-3">
-<article class="card"><h3>Behance</h3><p>Longer case presentations of identity and campaign work.</p><a href="https://www.behance.net/sheikh-marq" rel="noopener">Open Behance profile</a></article>
-<article class="card"><h3>Portfolio folder</h3><p>A shared Drive folder with additional work samples.</p><a href="https://drive.google.com/drive/folders/16Nz12UwOuGtxU6yoi8__qpDY6LA6tMVQ" rel="noopener">Open the portfolio folder</a></article>
-<article class="card"><h3>Instagram</h3><p>Design notes, breakdowns and recent pieces as they are published.</p><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Open Instagram @sheikh.marq_</a></article>
+<article class="card"><h3>Behance</h3><p data-i18n="longer.case.presentations.of.identity.and.ebc1c8">Longer case presentations of identity and campaign work.</p><a href="https://www.behance.net/sheikh-marq" rel="noopener" data-i18n="open.behance.profile.d456e2">Open Behance profile</a></article>
+<article class="card"><h3 data-i18n="portfolio.folder.efc2dc">Portfolio folder</h3><p data-i18n="a.shared.drive.folder.with.additional.work.7753d0">A shared Drive folder with additional work samples.</p><a href="https://drive.google.com/drive/folders/16Nz12UwOuGtxU6yoi8__qpDY6LA6tMVQ" rel="noopener" data-i18n="open.the.portfolio.folder.3b650e">Open the portfolio folder</a></article>
+<article class="card"><h3 data-i18n="instagram.55f015">Instagram</h3><p data-i18n="design.notes.breakdowns.and.recent.pieces.d1cced">Design notes, breakdowns and recent pieces as they are published.</p><a href="https://www.instagram.com/sheikh.marq_" rel="noopener" data-i18n="open.instagram.sheikh.marq.fde16e">Open Instagram @sheikh.marq_</a></article>
 </div>
 </div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Have a project in mind?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="../contact/">Get in touch</a>
-<a class="btn btn-ghost" href="../work/">See the work</a></div>
+<h2 data-i18n="have.a.project.in.mind.c8cde2">Have a project in mind?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="../contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="../work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="../about/">About</a></li>
-<li><a href="../work/">Work</a></li>
-<li><a href="../services/">Services</a></li>
-<li><a href="../articles/">Articles</a></li>
-<li><a href="../faq/">FAQ</a></li>
-<li><a href="../contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="../about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="../work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="../services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -113,8 +128,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="../assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/site.js"></script>
 </body></html>

@@ -76,3 +76,27 @@ Tool tiles (Photoshop, Illustrator and the rest) live in
   an unlicensed local business, a team structure, or a business base
   in any one country.
 - The contact form opens the visitor's email app. It stores nothing.
+
+## Recent Projects slides (home and work page)
+
+Recent Projects shows ONE slide per category, in this order: Logos,
+Brand identity, Social media, Posters, Print work, Website design,
+AI-assisted visuals. For each category it picks the first project in
+`PROJECTS` with `recent: true` in that category. So to change a slide,
+add your new project at the top of the list with `recent: true` and set
+the older example in that category to `recent: false`. The slide in the
+centre of the screen lights up clear; slides away from the centre stay
+dark. This works the same on mobile and desktop, in English and Arabic.
+
+## Add a From my feed flip card
+
+1. Put a square thumbnail in `images/feed/`, for example
+   `images/feed/instagram-post.jpg`. JPG or PNG both work.
+2. Open `assets/js/projects-data.js` and find `FEED_ITEMS` at the bottom.
+3. Copy one block, paste it at the top of the list, and change
+   `platform` (Instagram, Facebook, YouTube, Behance), `title`,
+   `link` (the original post URL) and `thumbnail`
+   (for example `images/feed/instagram-post.jpg`).
+4. Save and commit. The card keeps the same square cube shape, the
+   blurred thumbnail front, the flip animation, and the redirect to
+   your link automatically. Nothing else needs editing.

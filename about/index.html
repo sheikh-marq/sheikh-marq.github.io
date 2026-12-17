@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>About Sheikh Marq | Shaik Musharaf Alam, graphic designer</title>
 <meta name="description" content="About Sheikh Marq, the design brand of Shaik Musharaf Alam. A graphic designer with GCC market experience working across brand identity, social media design, posters, print, websites and AI-assisted visuals.">
 <link rel="canonical" href="https://sheikh-marq.github.io/about/">
@@ -44,75 +51,82 @@
 </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href=".././" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././">Home</a></li><li><a href="../about/" aria-current="page">About</a></li><li><a href="../work/">Work</a></li><li><a href="../services/">Services</a></li><li><a href="../articles/">Articles</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././" data-i18n="home.8cf04a">Home</a></li><li><a href="../about/" aria-current="page" data-i18n="about.8f7f4c">About</a></li><li><a href="../work/" data-i18n="work.0f9263">Work</a></li><li><a href="../services/" data-i18n="services.992a0f">Services</a></li><li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li><li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li><li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
 <section class="page-hero"><div class="wrap">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././">Home</a> / <span aria-current="page">About</span></nav>
-<p class="eyebrow">About</p>
-<h1>The designer behind the Marq</h1>
-<p class="lead">Sheikh Marq is the public brand of Shaik Musharaf Alam, also known as Musharaf Smart. Your Brand. My Marq. is more than a tagline. It is how the work is approached: your business keeps its character, and the design gives it a clear, recognisable mark.</p>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././" data-i18n="home.8cf04a">Home</a> / <span aria-current="page" data-i18n="about.8f7f4c">About</span></nav>
+<p class="eyebrow" data-i18n="about.8f7f4c">About</p>
+<h1 class="shiny" data-i18n="the.designer.behind.the.marq.570498">The designer behind the Marq</h1>
+<p class="lead" data-i18n="about.intro">Sheikh Marq is the public brand of Shaik Musharaf Alam, also known as Musharaf Smart. Your Brand. My Marq. is more than a tagline. It is how the work is approached: your business keeps its character, and the design gives it a clear, recognisable mark.</p>
 </div></section>
 <section><div class="wrap split">
 <div>
-<h2>Background</h2>
-<p>I am a graphic designer from India with GCC market experience, serving clients across Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman. Earlier in my career I taught design and trained other designers, and that still shows in how I present work: options come with reasons, not just pictures.</p>
-<p>My day-to-day work covers brand identity and logo design, social media campaigns and carousels, posters, editorial and print layout, motion pieces, and websites. A growing part of the work is AI-assisted visuals for social campaigns, where generated scenes are directed carefully and then corrected and finished by hand, because small details are exactly where generated images tend to fail.</p>
-<p>The design language I return to is cinematic and editorial: strong type, controlled colour, generous space, and images that look photographed rather than rendered. Whether the piece is a logo or a campaign poster, it should still make sense at a glance and reward a closer look.</p>
+<h2 data-i18n="background.a9ded1">Background</h2>
+<p data-i18n="about.bg1">I am a graphic designer from India with GCC market experience, serving clients across Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman. Earlier in my career I taught design and trained other designers, and that still shows in how I present work: options come with reasons, not just pictures.</p>
+<p data-i18n="about.bg2">My day-to-day work covers brand identity and logo design, social media campaigns and carousels, posters, editorial and print layout, motion pieces, and websites. A growing part of the work is AI-assisted visuals for social campaigns, where generated scenes are directed carefully and then corrected and finished by hand, because small details are exactly where generated images tend to fail.</p>
+<p data-i18n="about.bg3">The design language I return to is cinematic and editorial: strong type, controlled colour, generous space, and images that look photographed rather than rendered. Whether the piece is a logo or a campaign poster, it should still make sense at a glance and reward a closer look.</p>
 <table class="facts">
-<tr><th scope="row">Name</th><td>Shaik Musharaf Alam</td></tr>
-<tr><th scope="row">Public brand</th><td>Sheikh Marq</td></tr>
-<tr><th scope="row">Also known as</th><td>Musharaf Smart</td></tr>
-<tr><th scope="row">Role</th><td>Graphic designer</td></tr>
-<tr><th scope="row">Market</th><td>GCC market experience, serving clients across the Gulf</td></tr>
-<tr><th scope="row">Focus</th><td>Brand identity, social media design, posters, print, websites, AI-assisted visuals</td></tr>
-<tr><th scope="row">Languages in design</th><td>English and Arabic layouts, including bilingual pieces</td></tr>
+<tr><th scope="row" data-i18n="name.49ee30">Name</th><td>Shaik Musharaf Alam</td></tr>
+<tr><th scope="row" data-i18n="public.brand.dd914f">Public brand</th><td>Sheikh Marq</td></tr>
+<tr><th scope="row" data-i18n="also.known.as.4985e3">Also known as</th><td>Musharaf Smart</td></tr>
+<tr><th scope="row" data-i18n="role.bbbabd">Role</th><td data-i18n="graphic.designer.e5bb92">Graphic designer</td></tr>
+<tr><th scope="row" data-i18n="market.31840a">Market</th><td data-i18n="gcc.market.experience.serving.clients.acro.e0ca2a">GCC market experience, serving clients across the Gulf</td></tr>
+<tr><th scope="row" data-i18n="focus.e24ee2">Focus</th><td data-i18n="brand.identity.social.media.design.posters.a49ddc">Brand identity, social media design, posters, print, websites, AI-assisted visuals</td></tr>
+<tr><th scope="row" data-i18n="languages.in.design.31c1e0">Languages in design</th><td data-i18n="english.and.arabic.layouts.including.bilin.a32233">English and Arabic layouts, including bilingual pieces</td></tr>
 </table>
 </div>
 <div><img class="about-photo" src="../about.jpg" alt="Sheikh Marq, graphic designer" width="800" height="1000" loading="lazy"></div>
 </div></section>
 <section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Tools</p>
-<h2>Tools of the trade</h2>
-<p class="muted">The software behind the work. Tools change from project to project, the thinking stays the same.</p></div>
+<div class="section-head"><p class="eyebrow" data-i18n="tools.8625e1">Tools</p>
+<h2 data-i18n="tools.of.the.trade.d56185">Tools of the trade</h2>
+<p class="muted" data-i18n="the.software.behind.the.work.tools.change.6bfd97">The software behind the work. Tools change from project to project, the thinking stays the same.</p></div>
 <div class="grid grid-3">
 <div class="card"><div style="display:grid;gap:.8rem"><span class="tool-tiles"><img class="tool-tile" src="../assets/img/tools/ps.svg" alt="Adobe Photoshop" width="38" height="38" loading="lazy"><span>Adobe Photoshop</span></span><span class="tool-tiles"><img class="tool-tile" src="../assets/img/tools/ai.svg" alt="Adobe Illustrator" width="38" height="38" loading="lazy"><span>Adobe Illustrator</span></span><span class="tool-tiles"><img class="tool-tile" src="../assets/img/tools/id.svg" alt="Adobe InDesign" width="38" height="38" loading="lazy"><span>Adobe InDesign</span></span><span class="tool-tiles"><img class="tool-tile" src="../assets/img/tools/ae.svg" alt="Adobe After Effects" width="38" height="38" loading="lazy"><span>Adobe After Effects</span></span><span class="tool-tiles"><img class="tool-tile" src="../assets/img/tools/pr.svg" alt="Adobe Premiere Pro" width="38" height="38" loading="lazy"><span>Adobe Premiere Pro</span></span><span class="tool-tiles"><img class="tool-tile" src="../assets/img/tools/figma.svg" alt="Figma" width="38" height="38" loading="lazy"><span>Figma</span></span></div></div>
-<div class="card"><h3>How I work</h3>
-<p>Talk first, so the brief is clear. Then direction, where the visual route is agreed before detailed design. Then design, with feedback rounds at sensible points. Then handover, with organised files and usage notes.</p>
-<a href="../services/">See the services and process</a></div>
-<div class="card"><h3>What I care about</h3>
-<p>Accuracy in small details, honest advice about what a project needs, and design systems that stay consistent after handover, not just on launch day.</p>
-<a href="../work/">See examples by category</a></div>
+<div class="card"><h3 data-i18n="how.i.work.f1e47e">How I work</h3>
+<p data-i18n="about.how">Talk first, so the brief is clear. Then direction, where the visual route is agreed before detailed design. Then design, with feedback rounds at sensible points. Then handover, with organised files and usage notes.</p>
+<a href="../services/" data-i18n="see.the.services.and.process.00b5ec">See the services and process</a></div>
+<div class="card"><h3 data-i18n="what.i.care.about.a74336">What I care about</h3>
+<p data-i18n="about.care">Accuracy in small details, honest advice about what a project needs, and design systems that stay consistent after handover, not just on launch day.</p>
+<a href="../work/" data-i18n="see.examples.by.category.15afce">See examples by category</a></div>
 </div>
 </div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Want to talk about a project?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="../contact/">Get in touch</a>
-<a class="btn btn-ghost" href="../work/">See the work</a></div>
+<h2 data-i18n="want.to.talk.about.a.project.ef8b16">Want to talk about a project?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="../contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="../work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="../about/">About</a></li>
-<li><a href="../work/">Work</a></li>
-<li><a href="../services/">Services</a></li>
-<li><a href="../articles/">Articles</a></li>
-<li><a href="../faq/">FAQ</a></li>
-<li><a href="../contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="../about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="../work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="../services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -122,8 +136,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="../assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/site.js"></script>
 </body></html>

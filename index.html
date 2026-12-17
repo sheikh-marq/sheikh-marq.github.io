@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>Sheikh Marq | Graphic designer with GCC market experience</title>
 <meta name="description" content="Sheikh Marq is the design brand of Shaik Musharaf Alam, a graphic designer with GCC market experience. Logo design, brand identity, social media design, posters, print, websites and AI-assisted visuals. Your Brand. My Marq.">
 <link rel="canonical" href="https://sheikh-marq.github.io/">
@@ -102,121 +109,143 @@
 </script>
 </head>
 <body data-root="">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href="./" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href="./" aria-current="page">Home</a></li><li><a href="about/">About</a></li><li><a href="work/">Work</a></li><li><a href="services/">Services</a></li><li><a href="articles/">Articles</a></li><li><a href="faq/">FAQ</a></li><li><a href="contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href="./" aria-current="page" data-i18n="home.8cf04a">Home</a></li><li><a href="about/" data-i18n="about.8f7f4c">About</a></li><li><a href="work/" data-i18n="work.0f9263">Work</a></li><li><a href="services/" data-i18n="services.992a0f">Services</a></li><li><a href="articles/" data-i18n="articles.7978b6">Articles</a></li><li><a href="faq/" data-i18n="faq.1fe917">FAQ</a></li><li><a href="contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
-<section class="hero"><div class="wrap">
-<p class="eyebrow">Graphic designer, GCC market experience</p>
-<h1>Sheikh Marq</h1>
-<p class="tagline">Your Brand. My Marq.</p>
-<p class="lead">I design logos, brand identities, social media visuals, posters, print work and websites for businesses across the GCC. The aim is simple: design that looks considered, reads clearly, and stays consistent wherever people meet your brand.</p>
-<div class="btn-row"><a class="btn btn-primary" href="work/">See the work</a>
-<a class="btn btn-ghost" href="contact/">Get in touch</a></div>
-<ul class="hero-points"><li>Logo and identity</li><li>Social media systems</li><li>Posters and print</li><li>AI-assisted visuals</li><li>Websites and SEO</li></ul>
+<section class="hero"><div class="hero-bg" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div><div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div><div class="wrap hero-inner">
+<p class="eyebrow" data-i18n="graphic.designer.gcc.market.experience.ad69eb">Graphic designer, GCC market experience</p>
+<h1 class="shiny">Sheikh Marq</h1>
+<p class="tagline shiny blue" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</p>
+<p class="lead" data-i18n="i.design.logos.brand.identities.social.med.2dcc98">I design logos, brand identities, social media visuals, posters, print work and websites for businesses across the GCC. The aim is simple: design that looks considered, reads clearly, and stays consistent wherever people meet your brand.</p>
+<div class="btn-row"><a class="btn btn-primary" href="work/" data-i18n="see.the.work.df46e0">See the work</a>
+<a class="btn btn-ghost" href="contact/" data-i18n="get.in.touch.7373ef">Get in touch</a></div>
+<ul class="hero-points"><li data-i18n="logo.and.identity.06773f">Logo and identity</li><li data-i18n="social.media.systems.f4311a">Social media systems</li><li data-i18n="posters.and.print.57120b">Posters and print</li><li data-i18n="ai.assisted.visuals.2ffab0">AI-assisted visuals</li><li data-i18n="websites.and.seo.3cb96c">Websites and SEO</li></ul>
+<a class="scroll-ind" href="#about" data-i18n-aria="hero.scroll.aria" aria-label="Scroll down to work categories"><span class="si-label" data-i18n="scroll.105078">Scroll</span><svg class="si-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><svg class="si-ch c2" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+
 </div></section>
 
-<section class="folder-section"><div class="wrap">
+<div class="band"><p class="sr-only" data-i18n="logo.design.brand.identity.social.media.de.4dfb4c">Logo design, brand identity, social media design, posters and print, AI-assisted design and website design. Designing brands that leave a mark.</p><div class="band-track"><div class="band-half" aria-hidden="true"><span data-i18n="logo.design.967b8e">Logo design</span><i></i><span data-i18n="brand.identity.07a6cf">Brand identity</span><i></i><span data-i18n="social.media.design.b26e3d">Social media design</span><i></i><span data-i18n="posters.and.print.57120b">Posters and print</span><i></i><span data-i18n="ai.assisted.design.53f9c6">AI-assisted design</span><i></i><span data-i18n="website.design.6e3788">Website design</span><i></i><span class="end" data-i18n="designing.brands.that.leave.a.mark.32804d">DESIGNING BRANDS THAT LEAVE A MARK</span><i></i></div><div class="band-half" aria-hidden="true"><span data-i18n="logo.design.967b8e">Logo design</span><i></i><span data-i18n="brand.identity.07a6cf">Brand identity</span><i></i><span data-i18n="social.media.design.b26e3d">Social media design</span><i></i><span data-i18n="posters.and.print.57120b">Posters and print</span><i></i><span data-i18n="ai.assisted.design.53f9c6">AI-assisted design</span><i></i><span data-i18n="website.design.6e3788">Website design</span><i></i><span class="end" data-i18n="designing.brands.that.leave.a.mark.32804d">DESIGNING BRANDS THAT LEAVE A MARK</span><i></i></div></div></div>
+
+<section class="about-section" id="about"><div class="wrap split">
+<div>
+<p class="eyebrow" data-i18n="about.8f7f4c">About</p>
+<h2 data-i18n="design.with.a.point.of.view.7a1d81">Design with a point of view</h2>
+<p data-i18n="i.am.shaik.musharaf.alam.a.graphic.designe.be7af4">I am Shaik Musharaf Alam, a graphic designer from India with GCC market experience, working under the name Sheikh Marq. My background includes teaching design, which shaped how I work now: every visual choice should have a reason I can explain in plain words.</p>
+<p data-i18n="most.of.my.work.sits.where.brand.identity.0a2e73">Most of my work sits where brand identity meets content: logos and systems on one side, social campaigns, posters and editorial visuals on the other. I use AI tools where they genuinely help, and finish the work by hand where accuracy matters.</p>
+<table class="facts"><tbody><tr><th data-i18n="name.49ee30">Name</th><td>Shaik Musharaf Alam</td></tr><tr><th data-i18n="public.brand.dd914f">Public brand</th><td>Sheikh Marq</td></tr><tr><th data-i18n="also.known.as.4985e3">Also known as</th><td>Musharaf Smart</td></tr><tr><th data-i18n="role.bbbabd">Role</th><td data-i18n="graphic.designer.e5bb92">Graphic designer</td></tr><tr><th data-i18n="market.31840a">Market</th><td data-i18n="gcc.market.experience.serving.clients.acro.e0ca2a">GCC market experience, serving clients across the Gulf</td></tr><tr><th data-i18n="focus.e24ee2">Focus</th><td data-i18n="brand.identity.social.media.design.posters.a49ddc">Brand identity, social media design, posters, print, websites, AI-assisted visuals</td></tr><tr><th data-i18n="languages.in.design.31c1e0">Languages in design</th><td data-i18n="english.and.arabic.layouts.including.bilin.a32233">English and Arabic layouts, including bilingual pieces</td></tr></tbody></table>
+<div class="btn-row"><a class="btn btn-primary" href="about/" data-i18n="more.about.me.8d1ea6">More about me</a></div>
+</div>
+<div><img class="about-photo" src="about.jpg" alt="Sheikh Marq, graphic designer" width="800" height="1000" loading="lazy"></div>
+</div></section>
+
+<section class="folder-section" id="categories"><div class="wrap">
 <div class="section-head">
-<p class="eyebrow">Work by category</p>
-<h2>One folder. Every category</h2>
-<p class="muted">All the work lives in one folder. Hover over it, tap it, or press Enter, and it spreads open into every category. Pick a card to open that gallery.</p>
+<p class="eyebrow" data-i18n="work.by.category.a7d1e8">Work by category</p>
+<h2 data-i18n="one.folder.every.category.cb9b3a">One folder. Every category</h2>
+<p class="muted" data-i18n="all.the.work.lives.in.one.folder.hover.ove.7fb803">All the work lives in one folder. Hover over it, tap it, or press Enter, and it spreads open into every category. Pick a card to open that gallery.</p>
 </div>
 <div class="folder-wrap">
 <button class="folder-toggle" type="button" aria-expanded="false" aria-controls="folder-cards" aria-label="Open the work folder to see every design category">
 <span class="folder-graphic" aria-hidden="true">
 <span class="folder-back"></span>
 <span class="folder-peek"><span></span><span></span><span></span><span></span></span>
-<span class="folder-front"><span class="folder-title">The Work Folder</span>
-<span class="folder-hint">Hover, tap or press Enter to spread it open</span></span>
+<span class="folder-front"><span class="folder-title" data-i18n="the.work.folder.ba6adf">The Work Folder</span>
+<span class="folder-hint" data-i18n="hover.tap.or.press.enter.to.spread.it.open.d7419b">Hover, tap or press Enter to spread it open</span></span>
 </span>
 </button>
-<div class="folder-cards" id="folder-cards"><a class="category-card" href="work/logo-design/">
-<h3>Logo design</h3><p>Marks that stay clear at any size, from a shop sign to a phone screen.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the logo design gallery</span></a><a class="category-card" href="work/brand-identity/">
-<h3>Brand identity</h3><p>Logo, colour, type and layout rules that make a business look like itself everywhere.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the brand identity gallery</span></a><a class="category-card" href="work/social-media-design/">
-<h3>Social media design</h3><p>Post and carousel systems that keep a feed recognisable week after week.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ae.svg" alt="Adobe After Effects" title="Adobe After Effects" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the social media design gallery</span></a><a class="category-card" href="work/posters/">
-<h3>Posters</h3><p>Campaign and service posters with one clear idea and room for the message to land.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the posters gallery</span></a><a class="category-card" href="work/print-work/">
-<h3>Print work</h3><p>Brochures, company profiles, cards and letterheads prepared properly for print.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the print work gallery</span></a><a class="category-card" href="work/website-design/">
-<h3>Website design</h3><p>Clean, fast websites designed around what visitors need to find and do.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/html.svg" alt="HTML" title="HTML" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/css.svg" alt="CSS" title="CSS" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the website design gallery</span></a><a class="category-card" href="work/ai-assisted-visuals/">
-<h3>AI-assisted visuals</h3><p>AI-generated scenes directed carefully, then finished by hand so details stay right.</p><span class="tool-tiles"><span class="tool-tile-label">Tools</span><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ai-tool.svg" alt="AI image tools" title="AI image tools" width="38" height="38" loading="lazy"></span>
-<span class="card-cta">Open the ai-assisted visuals gallery</span></a></div>
+<div class="folder-cards" id="folder-cards"><a class="category-card" href="work/logo-design/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 9-7 9-7-9z"/><circle cx="12" cy="12" r="2.6"/></svg>
+<h3 data-i18n="logo.design.967b8e">Logo design</h3><p data-i18n="marks.that.stay.clear.at.any.size.from.a.s.2df058">Marks that stay clear at any size, from a shop sign to a phone screen.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.logo.design.gallery.c81105">Open the logo design gallery</span></a><a class="category-card" href="work/brand-identity/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 12h16M12 4v16"/></svg>
+<h3 data-i18n="brand.identity.07a6cf">Brand identity</h3><p data-i18n="logo.colour.type.and.layout.rules.that.mak.02e8f1">Logo, colour, type and layout rules that make a business look like itself everywhere.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.brand.identity.gallery.408c0b">Open the brand identity gallery</span></a><a class="category-card" href="work/social-media-design/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="13" rx="3"/><path d="M8 6V5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-1"/></svg>
+<h3 data-i18n="social.media.design.b26e3d">Social media design</h3><p data-i18n="post.and.carousel.systems.that.keep.a.feed.d390f5">Post and carousel systems that keep a feed recognisable week after week.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ae.svg" alt="Adobe After Effects" title="Adobe After Effects" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.social.media.design.gallery.df459d">Open the social media design gallery</span></a><a class="category-card" href="work/posters/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg>
+<h3 data-i18n="posters.d695e0">Posters</h3><p data-i18n="campaign.and.service.posters.with.one.clea.0ae979">Campaign and service posters with one clear idea and room for the message to land.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.posters.gallery.9e438c">Open the posters gallery</span></a><a class="category-card" href="work/print-work/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13h10v8H7z"/></svg>
+<h3 data-i18n="print.work.7cd923">Print work</h3><p data-i18n="brochures.company.profiles.cards.and.lette.d35c49">Brochures, company profiles, cards and letterheads prepared properly for print.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="assets/img/tools/id.svg" alt="Adobe InDesign" title="Adobe InDesign" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ai.svg" alt="Adobe Illustrator" title="Adobe Illustrator" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.print.work.gallery.42b08c">Open the print work gallery</span></a><a class="category-card" href="work/website-design/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M6.5 7h.01M9.5 7h.01"/></svg>
+<h3 data-i18n="website.design.6e3788">Website design</h3><p data-i18n="clean.fast.websites.designed.around.what.v.5fcbe4">Clean, fast websites designed around what visitors need to find and do.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="assets/img/tools/figma.svg" alt="Figma" title="Figma" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/html.svg" alt="HTML" title="HTML" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/css.svg" alt="CSS" title="CSS" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.website.design.gallery.118531">Open the website design gallery</span></a><a class="category-card" href="work/ai-assisted-visuals/"><svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
+<h3 data-i18n="ai.assisted.visuals.2ffab0">AI-assisted visuals</h3><p data-i18n="ai.generated.scenes.directed.carefully.the.b6b685">AI-generated scenes directed carefully, then finished by hand so details stay right.</p><span class="tool-tiles"><span class="tool-tile-label" data-i18n="tools.8625e1">Tools</span><img class="tool-tile" src="assets/img/tools/ps.svg" alt="Adobe Photoshop" title="Adobe Photoshop" width="38" height="38" loading="lazy"><img class="tool-tile" src="assets/img/tools/ai-tool.svg" alt="AI image tools" title="AI image tools" width="38" height="38" loading="lazy"></span>
+<span class="card-cta" data-i18n="open.the.ai.assisted.visuals.gallery.cc08d5">Open the ai-assisted visuals gallery</span></a></div>
 </div>
 </div></section>
 
-<section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Recent projects</p>
-<h2>Latest work</h2>
-<p class="muted">The most recent pieces across all categories. Open the work page for the full galleries.</p></div>
-<div class="grid grid-3" data-projects="recent" data-limit="6"></div>
-<div class="btn-row"><a class="btn btn-ghost" href="work/">Browse all work</a></div>
+<section class="recent-section" id="recent"><div class="wrap">
+<div class="section-head"><p class="eyebrow" data-i18n="recent.projects.486c34">Recent projects</p>
+<h2 data-i18n="latest.work.c4da61">Latest work</h2>
+<p class="muted" data-i18n="the.most.recent.pieces.across.all.categori.451981">The most recent pieces across all categories. Open the work page for the full galleries.</p></div>
+<div class="recent-track" data-projects="recent" data-limit="7" tabindex="0" role="region" aria-label="Recent projects by category"></div>
+<p class="track-hint muted" data-i18n="recent.hint">Scroll or drag sideways. The slide in the centre lights up.</p>
+<div class="btn-row"><a class="btn btn-ghost" href="work/" data-i18n="browse.all.work.7d5610">Browse all work</a></div>
+</div></section>
+
+<section class="feed-section" id="feed"><div class="wrap">
+<div class="section-head"><p class="eyebrow" data-i18n="feed.eyebrow">From my feed</p>
+<h2 data-i18n="feed.title">From my feed</h2>
+<p class="muted" data-i18n="feed.sub">Tap a card. It flips, then opens the original post on its platform.</p></div>
+<div class="feed-grid" data-feed></div>
+</div></section>
+
+<section class="services-section" id="services"><div class="wrap">
+<div class="section-head"><p class="eyebrow" data-i18n="services.992a0f">Services</p>
+<h2 data-i18n="svc.title">Design work I do</h2>
+<p class="muted" data-i18n="six.services.described.honestly.on.the.ser.fdd728">Six services, described honestly on the services page with deliverables and process.</p></div>
+<div class="grid grid-3"><article class="card service-card"><h3 data-i18n="logo.design.967b8e">Logo design</h3><p data-i18n="a.mark.built.to.work.everywhere.it.has.to.0e48bb">A mark built to work everywhere it has to live: signage, packaging, social profiles and small print.</p><a href="services/#logo-design" data-i18n="read.about.logo.design.df7d24">Read about logo design</a></article><article class="card service-card"><h3 data-i18n="brand.identity.07a6cf">Brand identity</h3><p data-i18n="the.full.visual.system.around.the.logo.so.a6d4fc">The full visual system around the logo, so every touchpoint looks like it came from the same business.</p><a href="services/#brand-identity" data-i18n="read.about.brand.identity.c0fe4b">Read about brand identity</a></article><article class="card service-card"><h3 data-i18n="social.media.design.b26e3d">Social media design</h3><p data-i18n="post.carousel.and.story.designs.built.as.a.64dec1">Post, carousel and story designs built as a system, not one-off pictures that drift apart over time.</p><a href="services/#social-media-design" data-i18n="read.about.social.media.design.e20e2f">Read about social media design</a></article><article class="card service-card"><h3 data-i18n="posters.and.print.57120b">Posters and print</h3><p data-i18n="posters.brochures.company.profiles.cards.a.92c4e2">Posters, brochures, company profiles, cards and letterheads, designed with print production in mind.</p><a href="services/#posters-print" data-i18n="read.about.posters.and.print.a0aa2d">Read about posters and print</a></article><article class="card service-card"><h3 data-i18n="ai.assisted.design.53f9c6">AI-assisted design</h3><p data-i18n="ai.image.generation.used.with.direction.an.c8ea74">AI image generation used with direction and judgement, then finished by hand so the details are right.</p><a href="services/#ai-assisted-design" data-i18n="read.about.ai.assisted.design.267713">Read about ai-assisted design</a></article><article class="card service-card"><h3 data-i18n="website.design.and.seo.5aaa6c">Website design and SEO</h3><p data-i18n="clean.fast.websites.that.explain.what.you.e55ac4">Clean, fast websites that explain what you do clearly, for visitors and for search engines.</p><a href="services/#website-seo" data-i18n="read.about.website.design.and.seo.7967b8">Read about website design and seo</a></article></div>
+<div class="btn-row"><a class="btn btn-ghost" href="services/" data-i18n="all.services.in.detail.d250f1">All services in detail</a></div>
 </div></section>
 
 <section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Services</p>
-<h2>What I can design for you</h2>
-<p class="muted">Six services, described honestly on the services page with deliverables and process.</p></div>
-<div class="grid grid-3"><article class="card"><h3>Logo design</h3><p>A mark built to work everywhere it has to live: signage, packaging, social profiles and small print.</p><a href="services/#logo-design">Read about logo design</a></article><article class="card"><h3>Brand identity</h3><p>The full visual system around the logo, so every touchpoint looks like it came from the same business.</p><a href="services/#brand-identity">Read about brand identity</a></article><article class="card"><h3>Social media design</h3><p>Post, carousel and story designs built as a system, not one-off pictures that drift apart over time.</p><a href="services/#social-media-design">Read about social media design</a></article><article class="card"><h3>Posters and print</h3><p>Posters, brochures, company profiles, cards and letterheads, designed with print production in mind.</p><a href="services/#posters-print">Read about posters and print</a></article><article class="card"><h3>AI-assisted design</h3><p>AI image generation used with direction and judgement, then finished by hand so the details are right.</p><a href="services/#ai-assisted-design">Read about ai-assisted design</a></article><article class="card"><h3>Website design and SEO</h3><p>Clean, fast websites that explain what you do clearly, for visitors and for search engines.</p><a href="services/#website-seo">Read about website design and seo</a></article></div>
-<div class="btn-row"><a class="btn btn-ghost" href="services/">All services in detail</a></div>
+<div class="section-head"><p class="eyebrow" data-i18n="articles.7978b6">Articles</p>
+<h2 data-i18n="notes.on.design.and.branding.7ac593">Notes on design and branding</h2>
+<p class="muted" data-i18n="practical.writing.on.choosing.a.designer.l.a23fc4">Practical writing on choosing a designer, logo and identity decisions, AI in design, and being found by search.</p></div>
+<div class="grid grid-3"><article class="card"><h3 data-i18n="how.to.choose.a.graphic.designer.e0bf7a">How to choose a graphic designer</h3><p data-i18n="a.practical.guide.to.reading.a.portfolio.a.352bf8">A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p><a href="articles/how-to-choose-a-graphic-designer.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="brand.identity.vs.logo.what.is.the.differe.597f4a">Brand identity vs logo: what is the difference</h3><p data-i18n="a.logo.is.one.mark.a.brand.identity.is.the.32ab6d">A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="articles/brand-identity-vs-logo.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="the.logo.design.process.step.by.step.fe7c4d">The logo design process, step by step</h3><p data-i18n="from.the.first.brief.to.final.files.what.h.f502b1">From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p><a href="articles/logo-design-process.html" data-i18n="read.the.article.0bd307">Read the article</a></article></div>
+<div class="btn-row"><a class="btn btn-ghost" href="articles/" data-i18n="read.all.articles.a231b7">Read all articles</a></div>
 </div></section>
 
-<section><div class="wrap split">
-<div>
-<p class="eyebrow">About</p>
-<h2>Design with a point of view</h2>
-<p>I am Shaik Musharaf Alam, a graphic designer from India with GCC market experience, working under the name Sheikh Marq. My background includes teaching design, which shaped how I work now: every visual choice should have a reason I can explain in plain words.</p>
-<p>Most of my work sits where brand identity meets content: logos and systems on one side, social campaigns, posters and editorial visuals on the other. I use AI tools where they genuinely help, and finish the work by hand where accuracy matters.</p>
-<div class="btn-row"><a class="btn btn-primary" href="about/">More about me</a></div>
-</div>
-<div><img class="about-photo" src="about.jpg" alt="Sheikh Marq, graphic designer" width="800" height="1000" loading="lazy"></div>
+<section class="ask-section" id="ask"><div class="wrap">
+<div class="section-head"><p class="eyebrow" data-i18n="ask.eyebrow">Quick answers</p>
+<h2 class="metallic" data-i18n="ask.title">Ask Marq</h2>
+<p class="muted" data-i18n="ask.sub">Short answers to the questions people ask most. The full list is on the FAQ page.</p></div>
+<div class="faq-item"><h3 data-i18n="who.is.sheikh.marq.e00370">Who is Sheikh Marq?</h3><p data-i18n="faq.a1">Sheikh Marq is the public brand of Shaik Musharaf Alam, also known as Musharaf Smart, a graphic designer with GCC market experience. The tagline is "Your Brand. My Marq." Work includes logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals.</p></div><div class="faq-item"><h3 data-i18n="what.design.services.does.sheikh.marq.offe.6e7e82">What design services does Sheikh Marq offer?</h3><p data-i18n="faq.a2">Logo design, brand identity, social media design, posters and print, AI-assisted design, and website design with SEO. Each service is described on the services page, with examples in the work galleries.</p></div><div class="faq-item"><h3 data-i18n="which.markets.does.sheikh.marq.serve.57bd69">Which markets does Sheikh Marq serve?</h3><p data-i18n="faq.a3">Sheikh Marq serves clients across the GCC, including Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman, with design work shaped by how brands are seen in Gulf markets.</p></div>
+<div class="btn-row"><a class="btn btn-ghost" href="faq/" data-i18n="all.questions.and.answers.0dcc52">All questions and answers</a></div>
 </div></section>
 
-<section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Articles</p>
-<h2>Notes on design and branding</h2>
-<p class="muted">Practical writing on choosing a designer, logo and identity decisions, AI in design, and being found by search.</p></div>
-<div class="grid grid-3"><article class="card"><h3>How to choose a graphic designer</h3><p>A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p><a href="articles/how-to-choose-a-graphic-designer.html">Read the article</a></article><article class="card"><h3>Brand identity vs logo: what is the difference</h3><p>A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="articles/brand-identity-vs-logo.html">Read the article</a></article><article class="card"><h3>The logo design process, step by step</h3><p>From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p><a href="articles/logo-design-process.html">Read the article</a></article></div>
-<div class="btn-row"><a class="btn btn-ghost" href="articles/">Read all articles</a></div>
-</div></section>
-
-<section><div class="wrap">
-<div class="section-head"><p class="eyebrow">Questions</p>
-<h2>Common questions</h2></div>
-<div class="faq-item"><h3>Who is Sheikh Marq?</h3><p>Sheikh Marq is the public brand of Shaik Musharaf Alam, also known as Musharaf Smart, a graphic designer with GCC market experience. The tagline is "Your Brand. My Marq." Work includes logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals.</p></div><div class="faq-item"><h3>What design services does Sheikh Marq offer?</h3><p>Logo design, brand identity, social media design, posters and print, AI-assisted design, and website design with SEO. Each service is described on the services page, with examples in the work galleries.</p></div><div class="faq-item"><h3>Which markets does Sheikh Marq serve?</h3><p>Sheikh Marq serves clients across the GCC, including Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman, with design work shaped by how brands are seen in Gulf markets.</p></div>
-<div class="btn-row"><a class="btn btn-ghost" href="faq/">All questions and answers</a></div>
-</div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Have a project in mind?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="contact/">Get in touch</a>
-<a class="btn btn-ghost" href="work/">See the work</a></div>
+<h2 data-i18n="have.a.project.in.mind.c8cde2">Have a project in mind?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="about/">About</a></li>
-<li><a href="work/">Work</a></li>
-<li><a href="services/">Services</a></li>
-<li><a href="articles/">Articles</a></li>
-<li><a href="faq/">FAQ</a></li>
-<li><a href="contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -226,8 +255,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/site.js"></script>
 </body></html>

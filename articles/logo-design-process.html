@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>The logo design process, step by step | Sheikh Marq</title>
 <meta name="description" content="From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.">
 <link rel="canonical" href="https://sheikh-marq.github.io/articles/logo-design-process.html">
@@ -77,38 +84,45 @@
 </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href=".././" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././">Home</a></li><li><a href="../about/">About</a></li><li><a href="../work/">Work</a></li><li><a href="../services/">Services</a></li><li><a href="../articles/" aria-current="page">Articles</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././" data-i18n="home.8cf04a">Home</a></li><li><a href="../about/" data-i18n="about.8f7f4c">About</a></li><li><a href="../work/" data-i18n="work.0f9263">Work</a></li><li><a href="../services/" data-i18n="services.992a0f">Services</a></li><li><a href="../articles/" aria-current="page" data-i18n="articles.7978b6">Articles</a></li><li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li><li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
 <section class="page-hero"><div class="wrap">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././">Home</a> / <a href="../articles/">Articles</a> / <span aria-current="page">The logo design process, step by step</span></nav>
-<p class="eyebrow">Notes on design and branding</p>
-<h1 style="text-transform:none;font-family:var(--font-body);font-weight:800;letter-spacing:0;font-size:clamp(2rem,5vw,3.2rem)">The logo design process, step by step</h1>
-<p class="lead">From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p>
-</div></section>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././" data-i18n="home.8cf04a">Home</a> / <a href="../articles/" data-i18n="articles.7978b6">Articles</a> / <span aria-current="page" data-i18n="the.logo.design.process.step.by.step.fe7c4d">The logo design process, step by step</span></nav>
+<p class="eyebrow" data-i18n="notes.on.design.and.branding.7ac593">Notes on design and branding</p>
+<h1 style="text-transform:none;font-family:var(--font-body);font-weight:800;letter-spacing:0;font-size:clamp(2rem,5vw,3.2rem)" data-i18n="the.logo.design.process.step.by.step.fe7c4d">The logo design process, step by step</h1>
+<p class="lead" data-i18n="from.the.first.brief.to.final.files.what.h.f502b1">From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p>
+<p class="art-note" data-i18n="articles.are.currently.available.in.englis.709047">Articles are currently available in English.</p></div></section>
 <section><div class="wrap">
 <article class="article-body">
-<p class="byline">By <a href="../about/">Sheikh Marq</a> (Shaik Musharaf Alam), graphic designer with GCC market experience. Published 17 December 2026.</p>
-<p>A good logo design process moves in a clear order: understand the business, research the market, explore concepts, refine one direction, build the variations, then hand over files you can actually use. Skipping the early steps is the usual reason a logo looks fine on day one and causes problems later. This guide walks through each stage so you know what to expect and what to prepare.</p>
+<p class="byline" data-i18n="art.byline">By <a href="../about/">Sheikh Marq</a> (Shaik Musharaf Alam), graphic designer with GCC market experience. Published 17 December 2026.</p>
+<p data-i18n="art.intro.logo">A good logo design process moves in a clear order: understand the business, research the market, explore concepts, refine one direction, build the variations, then hand over files you can actually use. Skipping the early steps is the usual reason a logo looks fine on day one and causes problems later. This guide walks through each stage so you know what to expect and what to prepare.</p>
 
-<h2>Start with a proper brief</h2>
+<h2 data-i18n="art.h31">Start with a proper brief</h2>
 <p>Everything begins with a short, honest brief. A designer needs to know what your business does, who it serves, what makes it different, and where the logo will appear most often. A signboard, a phone screen, packaging and a uniform embroidery all place different demands on a mark. If those uses are clear from the start, the design can be tested against real conditions instead of guesses.</p>
-<h2>Research before drawing</h2>
+<h2 data-i18n="art.h32">Research before drawing</h2>
 <p>Research is quiet work, and it is where a lot of value sits. The designer looks at competitors, checks what symbols and colours are already crowded in your market, and notes what your audience expects to see. In GCC markets, that can include how Arabic and English names sit together, whether a mark reads well right to left as well as left to right, and whether a colour carries a meaning you did not intend.</p>
-<h2>Concepts, not endless options</h2>
+<h2 data-i18n="art.h33">Concepts, not endless options</h2>
 <p>Next come concepts. Most designers present a small set of distinct directions rather than twenty versions of the same idea. Each concept should have a reason behind it, such as a letterform built from your initials, a shape drawn from your product, or a wordmark that carries the personality on its own. When you review them, judge each one against the brief first and your personal preference second.</p>
 <p>A practical way to review is to look at each concept at three sizes: large, business card size, and tiny. Then imagine it in one colour only. A strong mark stays recognisable in black and white, because fax copies, stamps, engraving and single colour printing will test it sooner or later. If a concept only works with a gradient and a shadow, it is not finished yet.</p>
 
-<h2>Refinement of one direction</h2>
+<h2 data-i18n="art.h34">Refinement of one direction</h2>
 <p>Once a direction is chosen, refinement begins. This is detailed work: adjusting spacing between letters, balancing the weight of lines, fixing awkward corners, and checking how the symbol and name sit together. Small changes at this stage make a logo feel calm and professional rather than almost right. Feedback works best when it is specific. Saying the mark feels too heavy for a calm, premium service gives a designer something to act on. Asking to make it pop does not.</p>
-<h2>Variations you will need</h2>
+<h2 data-i18n="art.h35">Variations you will need</h2>
 <p>A single logo file is rarely enough. Most businesses need a small family of versions that share the same look:</p>
 <ul>
 <li>Primary version, used in most places</li>
@@ -117,9 +131,9 @@
 <li>One colour versions in black and white</li>
 <li>A version that sits safely on dark backgrounds</li>
 </ul>
-<h2>File formats and handover</h2>
+<h2 data-i18n="art.h36">File formats and handover</h2>
 <p>At handover you should receive files for print, screen and everyday office use. Vector files such as AI, EPS or SVG scale to any size without losing quality, and they are what printers and sign makers will ask for. PNG files with transparent backgrounds suit websites and presentations. JPG files suit documents where transparency is not needed, and a PDF version is handy for sharing a clean reference. Ask for colour values in CMYK, RGB and HEX, and keep the full set backed up in one folder.</p>
-<h2>What to prepare before you start</h2>
+<h2 data-i18n="art.h37">What to prepare before you start</h2>
 <ul>
 <li>Your exact business name, in English and Arabic if both will be used</li>
 <li>A short description of your customers and your main competitors</li>
@@ -129,10 +143,10 @@
 </ul>
 <p>Timelines vary with complexity and how quickly feedback comes back. A straightforward wordmark can move faster than a bilingual identity with several variations. What slows projects down most is rarely the drawing. It is unclear approval, late changes to the business name, or feedback that arrives in pieces. A clear brief and prompt replies usually matter more than anything else.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2 data-i18n="art.h38">Common mistakes to avoid</h2>
 <p>The most common mistake is designing for personal taste alone and ignoring where customers will meet the brand. Others include copying a competitor too closely, choosing colours that vanish on a phone screen in bright light, and asking for a logo that explains everything the business does. A logo does not need to tell the whole story. It needs to be recognised, remembered and reproduced cleanly for years.</p>
 
-<h2>Frequently asked questions</h2>
+<h2 data-i18n="art.h49">Frequently asked questions</h2>
 <h3>How many concepts should I expect?</h3>
 <p>A small set of distinct directions is normal. Quality of thinking matters more than quantity, and too many similar options make decisions harder, not easier.</p>
 <h3>Can I trademark the final logo?</h3>
@@ -142,34 +156,34 @@
 <h3>Why do I need vector files?</h3>
 <p>Vector files stay sharp at any size, from a pen to a building sign. Without them, suppliers may redraw your logo badly or charge you to recreate it.</p>
 
-<p>If you are planning a new identity, you can see examples of <a href="../work/logo-design/">logo design work by Sheikh Marq</a>, read more about <a href="../services/">brand identity and design services</a>, or explore how technology fits into the process in <a href="ai-in-graphic-design.html">AI in graphic design: where it helps and where it does not</a>. When you are ready to talk through your brief, <a href="../contact/">get in touch through the contact page</a>.</p>
+<p>If you are planning a new identity, you can see examples of <a href="../work/logo-design/">logo design work by Sheikh Marq</a>, read more about <a href="../services/">brand identity and design services</a>, or explore how technology fits into the process in <a href="ai-in-graphic-design.html" data-i18n="ai.in.graphic.design.where.it.helps.and.wh.7339a2">AI in graphic design: where it helps and where it does not</a>. When you are ready to talk through your brief, <a href="../contact/">get in touch through the contact page</a>.</p>
 </article>
 <div class="related">
-<h2>More notes on design and branding</h2>
-<div class="grid grid-3"><article class="card"><h3>How to choose a graphic designer</h3><p>A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p><a href="how-to-choose-a-graphic-designer.html">Read the article</a></article><article class="card"><h3>Brand identity vs logo: what is the difference</h3><p>A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="brand-identity-vs-logo.html">Read the article</a></article><article class="card"><h3>AI in graphic design: where it helps and where it does not</h3><p>An honest look at AI image tools in design work, their real strengths, their limits, and why human direction still decides quality.</p><a href="ai-in-graphic-design.html">Read the article</a></article></div>
+<h2 data-i18n="more.notes.on.design.and.branding.e0d5a7">More notes on design and branding</h2>
+<div class="grid grid-3"><article class="card"><h3 data-i18n="how.to.choose.a.graphic.designer.e0bf7a">How to choose a graphic designer</h3><p data-i18n="a.practical.guide.to.reading.a.portfolio.a.352bf8">A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p><a href="how-to-choose-a-graphic-designer.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="brand.identity.vs.logo.what.is.the.differe.597f4a">Brand identity vs logo: what is the difference</h3><p data-i18n="a.logo.is.one.mark.a.brand.identity.is.the.32ab6d">A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="brand-identity-vs-logo.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="ai.in.graphic.design.where.it.helps.and.wh.7339a2">AI in graphic design: where it helps and where it does not</h3><p data-i18n="an.honest.look.at.ai.image.tools.in.design.0925ce">An honest look at AI image tools in design work, their real strengths, their limits, and why human direction still decides quality.</p><a href="ai-in-graphic-design.html" data-i18n="read.the.article.0bd307">Read the article</a></article></div>
 </div>
 </div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Have a project in mind?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="../contact/">Get in touch</a>
-<a class="btn btn-ghost" href="../work/">See the work</a></div>
+<h2 data-i18n="have.a.project.in.mind.c8cde2">Have a project in mind?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="../contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="../work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="../about/">About</a></li>
-<li><a href="../work/">Work</a></li>
-<li><a href="../services/">Services</a></li>
-<li><a href="../articles/">Articles</a></li>
-<li><a href="../faq/">FAQ</a></li>
-<li><a href="../contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="../about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="../work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="../services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -179,8 +193,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="../assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/site.js"></script>
 </body></html>

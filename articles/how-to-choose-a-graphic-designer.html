@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>How to choose a graphic designer | Sheikh Marq</title>
 <meta name="description" content="A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.">
 <link rel="canonical" href="https://sheikh-marq.github.io/articles/how-to-choose-a-graphic-designer.html">
@@ -77,32 +84,39 @@
 </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href=".././" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././">Home</a></li><li><a href="../about/">About</a></li><li><a href="../work/">Work</a></li><li><a href="../services/">Services</a></li><li><a href="../articles/" aria-current="page">Articles</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././" data-i18n="home.8cf04a">Home</a></li><li><a href="../about/" data-i18n="about.8f7f4c">About</a></li><li><a href="../work/" data-i18n="work.0f9263">Work</a></li><li><a href="../services/" data-i18n="services.992a0f">Services</a></li><li><a href="../articles/" aria-current="page" data-i18n="articles.7978b6">Articles</a></li><li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li><li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
 <section class="page-hero"><div class="wrap">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././">Home</a> / <a href="../articles/">Articles</a> / <span aria-current="page">How to choose a graphic designer</span></nav>
-<p class="eyebrow">Notes on design and branding</p>
-<h1 style="text-transform:none;font-family:var(--font-body);font-weight:800;letter-spacing:0;font-size:clamp(2rem,5vw,3.2rem)">How to choose a graphic designer</h1>
-<p class="lead">A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p>
-</div></section>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././" data-i18n="home.8cf04a">Home</a> / <a href="../articles/" data-i18n="articles.7978b6">Articles</a> / <span aria-current="page" data-i18n="how.to.choose.a.graphic.designer.e0bf7a">How to choose a graphic designer</span></nav>
+<p class="eyebrow" data-i18n="notes.on.design.and.branding.7ac593">Notes on design and branding</p>
+<h1 style="text-transform:none;font-family:var(--font-body);font-weight:800;letter-spacing:0;font-size:clamp(2rem,5vw,3.2rem)" data-i18n="how.to.choose.a.graphic.designer.e0bf7a">How to choose a graphic designer</h1>
+<p class="lead" data-i18n="a.practical.guide.to.reading.a.portfolio.a.352bf8">A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p>
+<p class="art-note" data-i18n="articles.are.currently.available.in.englis.709047">Articles are currently available in English.</p></div></section>
 <section><div class="wrap">
 <article class="article-body">
-<p class="byline">By <a href="../about/">Sheikh Marq</a> (Shaik Musharaf Alam), graphic designer with GCC market experience. Published 17 December 2026.</p>
-<p>Choose a graphic designer by looking at relevant work, asking how they work, and checking whether they can deliver the files your business actually needs. A strong portfolio matters, but clear communication and a sensible process matter just as much. The right fit is someone whose style suits your audience and who can explain their choices in plain language.</p>
-<h2>Start with the work, not the promise</h2>
+<p class="byline" data-i18n="art.byline">By <a href="../about/">Sheikh Marq</a> (Shaik Musharaf Alam), graphic designer with GCC market experience. Published 17 December 2026.</p>
+<p data-i18n="art.intro.choose">Choose a graphic designer by looking at relevant work, asking how they work, and checking whether they can deliver the files your business actually needs. A strong portfolio matters, but clear communication and a sensible process matter just as much. The right fit is someone whose style suits your audience and who can explain their choices in plain language.</p>
+<h2 data-i18n="art.h24">Start with the work, not the promise</h2>
 <p>A portfolio should show finished work in context, not only attractive mockups. Look for pieces that resemble the job you have in mind. If you need packaging, a menu, a social media campaign, or a full identity, past work in that category tells you more than a general collection of posters. Notice whether the designs still read clearly at a small size, whether the typography feels deliberate, and whether each project looks suited to its audience rather than copied from a trend.</p>
-<h2>Check style fit before you discuss details</h2>
+<h2 data-i18n="art.h25">Check style fit before you discuss details</h2>
 <p>Every designer has habits and preferences, even when they can work in several styles. Some lean towards minimal corporate layouts. Others are stronger with bold retail graphics, editorial design, or motion. Neither approach is better in general. The question is whether it fits your customers, your price level, and the places where the design will appear. A luxury law firm and a fast food outlet should not sound or look the same.</p>
 <p>Share two or three references you like and explain what you like about them. Mention the feeling, not only the colours. Calm, premium, playful, technical, and traditional all lead to different decisions. Also share examples you dislike. That often saves more time than a long brief because it closes off directions you would reject later. If the designer pushes back with a reason linked to your audience, listen. Good design advice is not always agreement.</p>
-<h2>Ask how the process will run</h2>
+<h2 data-i18n="art.h26">Ask how the process will run</h2>
 <p>Before work starts, ask what happens first, how many concepts you will see, when feedback is needed, and what counts as a revision. A clear process protects both sides. You should know whether research and strategy come before design, or whether the job begins straight away with visuals. For a logo or identity, some thinking about competitors, customers, and usage should come first. For a single poster with supplied copy, a shorter process may be enough.</p>
 <ul>
 <li>What information do you need from me before starting?</li>
@@ -111,14 +125,14 @@
 <li>What is the expected timeline, and what could delay it?</li>
 <li>Who owns the final artwork, and what usage rights are included?</li>
 </ul>
-<h2>Agree the deliverables in writing</h2>
+<h2 data-i18n="art.h27">Agree the deliverables in writing</h2>
 <p>Many disappointments come from vague deliverables. A logo is not one file. You may need vector files for print and signage, transparent PNG files for digital use, black and white versions, and a version that works on dark backgrounds. Social media work may need editable templates, exported images, or both. Print work needs the correct size, bleed, colour mode, and resolution. Agree these points before the final payment stage, not after the files arrive.</p>
-<h2>Consider Arabic and English needs in GCC markets</h2>
+<h2 data-i18n="art.h28">Consider Arabic and English needs in GCC markets</h2>
 <p>Businesses serving GCC markets often need Arabic and English to sit together without one language looking like an afterthought. Ask to see bilingual work if that matters to you. Check right to left layout, Arabic type choices, line spacing, and whether numbers, dates, and contact details remain easy to read. Arabic typography has its own structure, so simply placing translated text into an English layout rarely works well.</p>
 <p>Also think about local context. Photography, dress, architecture, food, and everyday details should feel recognisable to the audience you serve. Generic stock imagery can make a local business look distant. If the designer does not write Arabic, that is not automatically a problem. What matters is whether they work carefully with supplied or professionally translated copy, leave enough space for it, and check the final layout with someone who reads the language.</p>
-<h2>Red flags worth taking seriously</h2>
+<h2 data-i18n="art.h29">Red flags worth taking seriously</h2>
 <p>Be careful with anyone who promises a finished identity overnight, refuses to show relevant work, or cannot explain why a design looks the way it does. Very low prices often mean rushed work, copied elements, or files that are hard to use later. The opposite also applies. A high price alone does not prove quality. Judge the evidence in front of you.</p>
-<h2>Common questions</h2>
+<h2 data-i18n="common.questions.7f94eb">Common questions</h2>
 <h3>Should I choose a designer who specialises in my industry?</h3>
 <p>Industry experience can help, especially where rules or customer expectations are specific. It is not essential. Relevant design skills, audience understanding, and good questions often matter more than a long list of similar clients.</p>
 <h3>How much should I prepare before the first meeting?</h3>
@@ -128,31 +142,31 @@
 <p>If you are comparing options, start by reviewing <a href="../work/">selected design work</a>, then read about the <a href="../services/">design services available</a> and how a project can be structured. You may also find it useful to understand <a href="brand-identity-vs-logo.html">the difference between a logo and a full brand identity</a> before you decide on scope. When you are ready to discuss your project, <a href="../contact/">get in touch through the contact page</a> with a short outline of what you need.</p>
 </article>
 <div class="related">
-<h2>More notes on design and branding</h2>
-<div class="grid grid-3"><article class="card"><h3>Brand identity vs logo: what is the difference</h3><p>A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="brand-identity-vs-logo.html">Read the article</a></article><article class="card"><h3>The logo design process, step by step</h3><p>From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p><a href="logo-design-process.html">Read the article</a></article><article class="card"><h3>AI in graphic design: where it helps and where it does not</h3><p>An honest look at AI image tools in design work, their real strengths, their limits, and why human direction still decides quality.</p><a href="ai-in-graphic-design.html">Read the article</a></article></div>
+<h2 data-i18n="more.notes.on.design.and.branding.e0d5a7">More notes on design and branding</h2>
+<div class="grid grid-3"><article class="card"><h3 data-i18n="brand.identity.vs.logo.what.is.the.differe.597f4a">Brand identity vs logo: what is the difference</h3><p data-i18n="a.logo.is.one.mark.a.brand.identity.is.the.32ab6d">A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="brand-identity-vs-logo.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="the.logo.design.process.step.by.step.fe7c4d">The logo design process, step by step</h3><p data-i18n="from.the.first.brief.to.final.files.what.h.f502b1">From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p><a href="logo-design-process.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="ai.in.graphic.design.where.it.helps.and.wh.7339a2">AI in graphic design: where it helps and where it does not</h3><p data-i18n="an.honest.look.at.ai.image.tools.in.design.0925ce">An honest look at AI image tools in design work, their real strengths, their limits, and why human direction still decides quality.</p><a href="ai-in-graphic-design.html" data-i18n="read.the.article.0bd307">Read the article</a></article></div>
 </div>
 </div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Have a project in mind?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="../contact/">Get in touch</a>
-<a class="btn btn-ghost" href="../work/">See the work</a></div>
+<h2 data-i18n="have.a.project.in.mind.c8cde2">Have a project in mind?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="../contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="../work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="../about/">About</a></li>
-<li><a href="../work/">Work</a></li>
-<li><a href="../services/">Services</a></li>
-<li><a href="../articles/">Articles</a></li>
-<li><a href="../faq/">FAQ</a></li>
-<li><a href="../contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="../about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="../work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="../services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -162,8 +176,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="../assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/site.js"></script>
 </body></html>

@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>FAQ | Sheikh Marq graphic design questions</title>
 <meta name="description" content="Frequently asked questions about Sheikh Marq design services: who Sheikh Marq is, services offered, GCC markets served, Arabic and English design, files delivered, process, timelines and AI-assisted design.">
 <link rel="canonical" href="https://sheikh-marq.github.io/faq/">
@@ -114,44 +121,51 @@
 </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href=".././" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././">Home</a></li><li><a href="../about/">About</a></li><li><a href="../work/">Work</a></li><li><a href="../services/">Services</a></li><li><a href="../articles/">Articles</a></li><li><a href="../faq/" aria-current="page">FAQ</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././" data-i18n="home.8cf04a">Home</a></li><li><a href="../about/" data-i18n="about.8f7f4c">About</a></li><li><a href="../work/" data-i18n="work.0f9263">Work</a></li><li><a href="../services/" data-i18n="services.992a0f">Services</a></li><li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li><li><a href="../faq/" aria-current="page" data-i18n="faq.1fe917">FAQ</a></li><li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
 <section class="page-hero"><div class="wrap">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././">Home</a> / <span aria-current="page">FAQ</span></nav>
-<p class="eyebrow">FAQ</p>
-<h1>Questions, answered plainly</h1>
-<p class="lead">The questions that come up most about working with Sheikh Marq, answered directly. Anything else, ask through the contact page.</p>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././" data-i18n="home.8cf04a">Home</a> / <span aria-current="page" data-i18n="faq.1fe917">FAQ</span></nav>
+<p class="eyebrow" data-i18n="faq.1fe917">FAQ</p>
+<h1 class="shiny" data-i18n="questions.answered.plainly.5e8c2a">Questions, answered plainly</h1>
+<p class="lead" data-i18n="the.questions.that.come.up.most.about.work.5b2994">The questions that come up most about working with Sheikh Marq, answered directly. Anything else, ask through the contact page.</p>
 </div></section>
-<section><div class="wrap"><div class="faq-item"><h3>Who is Sheikh Marq?</h3><p>Sheikh Marq is the public brand of Shaik Musharaf Alam, also known as Musharaf Smart, a graphic designer with GCC market experience. The tagline is "Your Brand. My Marq." Work includes logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals.</p></div><div class="faq-item"><h3>What design services does Sheikh Marq offer?</h3><p>Logo design, brand identity, social media design, posters and print, AI-assisted design, and website design with SEO. Each service is described on the services page, with examples in the work galleries.</p></div><div class="faq-item"><h3>Which markets does Sheikh Marq serve?</h3><p>Sheikh Marq serves clients across the GCC, including Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman, with design work shaped by how brands are seen in Gulf markets.</p></div><div class="faq-item"><h3>Can designs be made in Arabic and English?</h3><p>Yes. Social campaigns, posters and documents can be designed in English, Arabic, or both together, with layouts that respect right-to-left reading where Arabic is used. Final Arabic copy is best supplied or approved by the client.</p></div><div class="faq-item"><h3>What files will I receive at the end of a project?</h3><p>You receive the files your project needs: vector source files for logos and identity work, print-ready files for printed material, and sized images for social media and web. File formats are agreed before work starts so there are no surprises at handover.</p></div><div class="faq-item"><h3>How does a project usually start?</h3><p>Send a short message through the contact page or by email describing what you need, who it is for, and your timeline. From there we agree the direction, the deliverables and the schedule before design work begins.</p></div><div class="faq-item"><h3>How long does a logo or brand identity take?</h3><p>It depends on the scope and how quickly feedback comes back. A single logo is faster than a full identity system with guidelines and templates. A realistic schedule is agreed at the start, based on the actual deliverables.</p></div><div class="faq-item"><h3>Do you use AI tools in design work?</h3><p>Yes, where they help. AI image tools are useful for exploring scenes and concepts, but generated images often get small details wrong. The working method here is two-stage: generate to a careful brief, then composite, correct and add text by hand.</p></div><div class="faq-item"><h3>Can you redesign an existing logo or brand?</h3><p>Yes. A redesign starts by looking at what people already recognise about the current brand, so the new design keeps the equity that matters and fixes what does not work.</p></div><div class="faq-item"><h3>Where can I see more work?</h3><p>The work page on this site groups projects by category. More pieces are on Behance, Instagram and the shared portfolio folder linked from the work page.</p></div></div></section>
+<section><div class="wrap"><div class="faq-item"><h3 data-i18n="who.is.sheikh.marq.e00370">Who is Sheikh Marq?</h3><p data-i18n="faq.a1">Sheikh Marq is the public brand of Shaik Musharaf Alam, also known as Musharaf Smart, a graphic designer with GCC market experience. The tagline is "Your Brand. My Marq." Work includes logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals.</p></div><div class="faq-item"><h3 data-i18n="what.design.services.does.sheikh.marq.offe.6e7e82">What design services does Sheikh Marq offer?</h3><p data-i18n="faq.a2">Logo design, brand identity, social media design, posters and print, AI-assisted design, and website design with SEO. Each service is described on the services page, with examples in the work galleries.</p></div><div class="faq-item"><h3 data-i18n="which.markets.does.sheikh.marq.serve.57bd69">Which markets does Sheikh Marq serve?</h3><p data-i18n="faq.a3">Sheikh Marq serves clients across the GCC, including Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman, with design work shaped by how brands are seen in Gulf markets.</p></div><div class="faq-item"><h3 data-i18n="can.designs.be.made.in.arabic.and.english.79a912">Can designs be made in Arabic and English?</h3><p data-i18n="faq.a4">Yes. Social campaigns, posters and documents can be designed in English, Arabic, or both together, with layouts that respect right-to-left reading where Arabic is used. Final Arabic copy is best supplied or approved by the client.</p></div><div class="faq-item"><h3 data-i18n="what.files.will.i.receive.at.the.end.of.a.876d50">What files will I receive at the end of a project?</h3><p data-i18n="faq.a5">You receive the files your project needs: vector source files for logos and identity work, print-ready files for printed material, and sized images for social media and web. File formats are agreed before work starts so there are no surprises at handover.</p></div><div class="faq-item"><h3 data-i18n="how.does.a.project.usually.start.877aba">How does a project usually start?</h3><p data-i18n="faq.a6">Send a short message through the contact page or by email describing what you need, who it is for, and your timeline. From there we agree the direction, the deliverables and the schedule before design work begins.</p></div><div class="faq-item"><h3 data-i18n="how.long.does.a.logo.or.brand.identity.tak.6f442f">How long does a logo or brand identity take?</h3><p data-i18n="faq.a7">It depends on the scope and how quickly feedback comes back. A single logo is faster than a full identity system with guidelines and templates. A realistic schedule is agreed at the start, based on the actual deliverables.</p></div><div class="faq-item"><h3 data-i18n="do.you.use.ai.tools.in.design.work.cb09bb">Do you use AI tools in design work?</h3><p data-i18n="faq.a8">Yes, where they help. AI image tools are useful for exploring scenes and concepts, but generated images often get small details wrong. The working method here is two-stage: generate to a careful brief, then composite, correct and add text by hand.</p></div><div class="faq-item"><h3 data-i18n="can.you.redesign.an.existing.logo.or.brand.ba998a">Can you redesign an existing logo or brand?</h3><p data-i18n="faq.a9">Yes. A redesign starts by looking at what people already recognise about the current brand, so the new design keeps the equity that matters and fixes what does not work.</p></div><div class="faq-item"><h3 data-i18n="where.can.i.see.more.work.0d9b2e">Where can I see more work?</h3><p data-i18n="faq.a10">The work page on this site groups projects by category. More pieces are on Behance, Instagram and the shared portfolio folder linked from the work page.</p></div></div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Still have a question?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="../contact/">Get in touch</a>
-<a class="btn btn-ghost" href="../work/">See the work</a></div>
+<h2 data-i18n="still.have.a.question.69042b">Still have a question?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="../contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="../work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="../about/">About</a></li>
-<li><a href="../work/">Work</a></li>
-<li><a href="../services/">Services</a></li>
-<li><a href="../articles/">Articles</a></li>
-<li><a href="../faq/">FAQ</a></li>
-<li><a href="../contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="../about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="../work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="../services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -161,8 +175,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="../assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/site.js"></script>
 </body></html>

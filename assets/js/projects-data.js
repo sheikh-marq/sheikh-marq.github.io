@@ -145,7 +145,7 @@ window.PROJECTS = [
     year: "2026",
     tools: ["InDesign", "Photoshop"],
     featured: true,
-    recent: false
+    recent: true
   },
   {
     title: "Example: business card and letterhead set",
@@ -193,3 +193,41 @@ window.CATEGORY_NAMES = {
   "website-design": "Website design",
   "ai-assisted-visuals": "AI-assisted visuals"
 };
+
+/* ============================================================
+   FROM MY FEED  -  flip cards on the home page
+   ============================================================
+   HOW TO ADD A FEED POST (Instagram, Facebook, YouTube, Behance)
+   1. Put the thumbnail image in:  images/feed/your-thumb.jpg
+      (square works best, the card keeps the same cube shape)
+   2. Copy one block below, paste it at the TOP of the list.
+   3. Change platform, title, link and thumbnail.
+   That is all. The blurred front, flip animation and redirect
+   to your link happen automatically for every entry.
+   ============================================================ */
+window.FEED_ITEMS = [
+  {
+    platform: "Instagram",
+    title: "@sheikh.marq_",
+    link: "https://www.instagram.com/sheikh.marq_/",
+    thumbnail: "assets/img/feed/instagram-sheikh-marq.svg"
+  },
+  {
+    platform: "Instagram",
+    title: "@musharaf_smart",
+    link: "https://www.instagram.com/musharaf_smart/",
+    thumbnail: "assets/img/feed/instagram-musharaf-smart.svg"
+  },
+  {
+    platform: "YouTube",
+    title: "@sheikhmarq",
+    link: "https://www.youtube.com/@sheikhmarq",
+    thumbnail: "assets/img/feed/youtube-sheikhmarq.svg"
+  },
+  {
+    platform: "Behance",
+    title: "sheikh-marq",
+    link: "https://www.behance.net/sheikh-marq",
+    thumbnail: "assets/img/feed/behance-sheikh-marq.svg"
+  }
+];

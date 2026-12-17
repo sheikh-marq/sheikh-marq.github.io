@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="night">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14" id="themeColor">
+<meta name="color-scheme" content="dark light">
+<script>
+/* runs first so the saved theme and language apply before anything paints */
+window.__loadAr=function(){if(window.__arLoaded)return;window.__arLoaded=true;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap';document.head.appendChild(l);};
+(function(){var d=document.documentElement;d.classList.add('js');try{var th=localStorage.getItem('sm-theme'),lg=localStorage.getItem('sm-lang');d.setAttribute('data-theme',th==='day'?'day':'night');var m=document.getElementById('themeColor');if(m)m.setAttribute('content',th==='day'?'#f3f6fc':'#070b14');if(lg==='ar'){d.lang='ar';d.dir='rtl';window.__loadAr();}}catch(e){}})();
+</script>
 <title>AI in graphic design: where it helps and where it does not | Sheikh Marq</title>
 <meta name="description" content="An honest look at AI image tools in design work, their real strengths, their limits, and why human direction still decides quality.">
 <link rel="canonical" href="https://sheikh-marq.github.io/articles/ai-in-graphic-design.html">
@@ -77,49 +84,56 @@
 </script>
 </head>
 <body data-root="../">
-<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ltGoo" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="3.6" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip.to.content.b58273">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href=".././" aria-label="Sheikh Marq home">
 <span class="brand-mark" aria-hidden="true">M</span>
-<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag">Your Brand. My Marq.</span></span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././">Home</a></li><li><a href="../about/">About</a></li><li><a href="../work/">Work</a></li><li><a href="../services/">Services</a></li><li><a href="../articles/" aria-current="page">Articles</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+<span><span class="brand-name">Sheikh Marq</span><span class="brand-tag" data-i18n="your.brand.my.marq.e266f9">Your Brand. My Marq.</span></span></a>
+<div class="header-tools">
+<button class="lt" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Day or night mode" data-tone="dark" title="Day / Night"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#fbbf24"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span><span class="lt-ico lt-on"><svg viewBox="0 0 24 24" fill="#e6ecff" stroke="#c7d2fe" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></span></span></span></span></button>
+<button class="lt" id="langToggle" type="button" role="switch" aria-checked="false" aria-label="Language: English or Arabic" data-tone="dark" title="EN / عربي"><span class="lt-track"><span class="lt-tint"></span><span class="lt-goo" aria-hidden="true"><i class="lt-blob"></i><i class="lt-trail"></i></span><span class="lt-ripple"></span><span class="lt-knob"><span class="lt-glass"><span class="lt-ico lt-off">EN</span><span class="lt-ico lt-on" lang="ar">عربي</span></span></span></span></button>
+</div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n="menu.b61541">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main navigation"><ul><li><a href=".././" data-i18n="home.8cf04a">Home</a></li><li><a href="../about/" data-i18n="about.8f7f4c">About</a></li><li><a href="../work/" data-i18n="work.0f9263">Work</a></li><li><a href="../services/" data-i18n="services.992a0f">Services</a></li><li><a href="../articles/" aria-current="page" data-i18n="articles.7978b6">Articles</a></li><li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li><li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 
 <section class="page-hero"><div class="wrap">
-<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././">Home</a> / <a href="../articles/">Articles</a> / <span aria-current="page">AI in graphic design: where it helps and where it does not</span></nav>
-<p class="eyebrow">Notes on design and branding</p>
-<h1 style="text-transform:none;font-family:var(--font-body);font-weight:800;letter-spacing:0;font-size:clamp(2rem,5vw,3.2rem)">AI in graphic design: where it helps and where it does not</h1>
-<p class="lead">An honest look at AI image tools in design work, their real strengths, their limits, and why human direction still decides quality.</p>
-</div></section>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href=".././" data-i18n="home.8cf04a">Home</a> / <a href="../articles/" data-i18n="articles.7978b6">Articles</a> / <span aria-current="page" data-i18n="ai.in.graphic.design.where.it.helps.and.wh.7339a2">AI in graphic design: where it helps and where it does not</span></nav>
+<p class="eyebrow" data-i18n="notes.on.design.and.branding.7ac593">Notes on design and branding</p>
+<h1 style="text-transform:none;font-family:var(--font-body);font-weight:800;letter-spacing:0;font-size:clamp(2rem,5vw,3.2rem)" data-i18n="ai.in.graphic.design.where.it.helps.and.wh.7339a2">AI in graphic design: where it helps and where it does not</h1>
+<p class="lead" data-i18n="an.honest.look.at.ai.image.tools.in.design.0925ce">An honest look at AI image tools in design work, their real strengths, their limits, and why human direction still decides quality.</p>
+<p class="art-note" data-i18n="articles.are.currently.available.in.englis.709047">Articles are currently available in English.</p></div></section>
 <section><div class="wrap">
 <article class="article-body">
-<p class="byline">By <a href="../about/">Sheikh Marq</a> (Shaik Musharaf Alam), graphic designer with GCC market experience. Published 17 December 2026.</p>
-<p>AI in graphic design helps most at the start of a project, when you need to explore ideas quickly, and it helps least at the finish, where accuracy, originality and judgement matter. Used well, it speeds up thinking. Used carelessly, it produces polished looking work with errors hiding inside it. The difference is human direction.</p>
+<p class="byline" data-i18n="art.byline">By <a href="../about/">Sheikh Marq</a> (Shaik Musharaf Alam), graphic designer with GCC market experience. Published 17 December 2026.</p>
+<p data-i18n="art.intro.ai">AI in graphic design helps most at the start of a project, when you need to explore ideas quickly, and it helps least at the finish, where accuracy, originality and judgement matter. Used well, it speeds up thinking. Used carelessly, it produces polished looking work with errors hiding inside it. The difference is human direction.</p>
 
-<h2>Where AI genuinely helps</h2>
+<h2 data-i18n="art.h1">Where AI genuinely helps</h2>
 <p>Concept exploration is the clearest win. A designer can test moods, compositions, lighting and colour directions in hours instead of days, then choose the strongest route before committing to detailed work. For a client presentation, that means seeing real options early rather than imagining them from a verbal description.</p>
 <p>AI tools are also useful for background variations, rough mockups, and removing or extending parts of an image during early drafts. They can suggest unexpected combinations that a person might not have tried. None of this replaces design skill. It gives that skill more raw material to work with, and it frees up time for the parts of a project that need careful thought.</p>
 
-<h2>Where AI falls short</h2>
+<h2 data-i18n="art.h2">Where AI falls short</h2>
 <p>Text is the most obvious weakness. Generated images often contain letters that look right at a glance and fall apart on closer inspection. Words bend, spellings drift, and Arabic lettering can become decorative shapes rather than readable language. Any headline, price or name that matters should be set by a person in proper design software, never trusted to an image generator.</p>
 <p>Hands, faces and fine detail still cause trouble too. Extra fingers are less common than they were, but jewellery, watch faces, product labels and reflections can quietly go wrong. Logos are another weak point. A generator can imitate the style of a logo, but it cannot build a clean, original vector mark with correct spacing that scales from a pen to a signboard.</p>
 <p>Accuracy is the deeper issue for businesses in this region. A generated landmark may look impressive while getting its structure wrong. Banknotes, uniforms, licence plates and local architecture can all carry small errors that local customers notice immediately. Those details matter because trust is built on them. A premium image with one wrong detail stops feeling premium.</p>
 
-<h2>Why human direction still matters</h2>
+<h2 data-i18n="art.h3">Why human direction still matters</h2>
 <p>A designer brings the brief, the audience and the brand into the room. AI does not know that your customers are cautious, that your competitor used the same visual idea last month, or that a certain colour will clash with your packaging. It predicts what looks plausible. A person decides what is right.</p>
 <p>Composition is part of that judgement. Where the eye goes first, how much empty space a layout needs, whether an image leaves room for a headline, and how a series of posts works together over a month are design decisions. A single attractive image is not a campaign. Consistency across slides, sizes and formats still has to be planned and checked by someone.</p>
 
-<h2>A responsible two stage workflow</h2>
+<h2 data-i18n="art.h4">A responsible two stage workflow</h2>
 <p>The workflow I trust has two stages. First, generate. Use AI to explore scenes, angles and moods, and treat every result as a draft. Write prompts with care, specifying the setting, camera angle, lens feel and lighting, and ask for images without text, numbers, logos or recognisable faces. That keeps the generated material flexible and avoids the weakest areas of the tools.</p>
 <p>Second, finish manually. Select the strongest image, correct what is wrong, composite elements where needed, and add all text, logos and brand colours in design software. Check details at full size. Compare landmarks and objects against reference photos. If something cannot be fixed cleanly, regenerate or choose a different image rather than hoping nobody notices. This second stage is where a generated picture becomes professional work.</p>
 
-<h2>Originality and copyright caution</h2>
+<h2 data-i18n="art.h5">Originality and copyright caution</h2>
 <p>There are open questions around AI images and rights, and the rules differ by tool, licence and country. Read the terms of any tool you use commercially, keep records of what you generated and how you changed it, and avoid prompts that ask for work in the style of a named living artist or a protected brand character. For a logo or a core brand asset, original vector work created for your business remains the safer path.</p>
 <p>Honesty with clients matters as well. If AI played a part in producing campaign imagery, there is no need to hide it, and no need to make it the headline either. What clients care about is whether the final work is accurate, on brand and safe to use.</p>
 
-<h2>Questions to ask before using an AI image</h2>
+<h2 data-i18n="art.h6">Questions to ask before using an AI image</h2>
 <ul>
 <li>Is every word, number and logo added manually and spelled correctly?</li>
 <li>Do hands, faces, products and reflections hold up at full size?</li>
@@ -129,7 +143,7 @@
 </ul>
 <p>If any answer is no, the image is not ready,.</p>
 
-<h2>Frequently asked questions</h2>
+<h2 data-i18n="art.h49">Frequently asked questions</h2>
 <h3>Can AI design my logo?</h3>
 <p>It can suggest directions, but a final logo needs clean vector construction, correct spacing and originality checks. Treat AI output as a sketch, not a finished mark.</p>
 <h3>Is AI imagery suitable for advertising?</h3>
@@ -142,31 +156,31 @@
 <p>You can see how this approach works in <a href="../work/ai-assisted-visuals/">AI assisted visuals by Sheikh Marq</a>, read about <a href="../services/">design services for GCC market brands</a>, and learn how identity work is built in <a href="logo-design-process.html">the logo design process, step by step</a>. If you have a campaign or brand project in mind, <a href="../contact/">start a conversation through the contact page</a>.</p>
 </article>
 <div class="related">
-<h2>More notes on design and branding</h2>
-<div class="grid grid-3"><article class="card"><h3>How to choose a graphic designer</h3><p>A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p><a href="how-to-choose-a-graphic-designer.html">Read the article</a></article><article class="card"><h3>Brand identity vs logo: what is the difference</h3><p>A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="brand-identity-vs-logo.html">Read the article</a></article><article class="card"><h3>The logo design process, step by step</h3><p>From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p><a href="logo-design-process.html">Read the article</a></article></div>
+<h2 data-i18n="more.notes.on.design.and.branding.e0d5a7">More notes on design and branding</h2>
+<div class="grid grid-3"><article class="card"><h3 data-i18n="how.to.choose.a.graphic.designer.e0bf7a">How to choose a graphic designer</h3><p data-i18n="a.practical.guide.to.reading.a.portfolio.a.352bf8">A practical guide to reading a portfolio, asking the right questions, and checking files and process before you commit to a designer.</p><a href="how-to-choose-a-graphic-designer.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="brand.identity.vs.logo.what.is.the.differe.597f4a">Brand identity vs logo: what is the difference</h3><p data-i18n="a.logo.is.one.mark.a.brand.identity.is.the.32ab6d">A logo is one mark. A brand identity is the full system around it. Here is how to tell which one your business actually needs.</p><a href="brand-identity-vs-logo.html" data-i18n="read.the.article.0bd307">Read the article</a></article><article class="card"><h3 data-i18n="the.logo.design.process.step.by.step.fe7c4d">The logo design process, step by step</h3><p data-i18n="from.the.first.brief.to.final.files.what.h.f502b1">From the first brief to final files: what happens at each stage of logo design, and what to prepare so the work goes smoothly.</p><a href="logo-design-process.html" data-i18n="read.the.article.0bd307">Read the article</a></article></div>
 </div>
 </div></section>
 <section><div class="wrap"><div class="cta-band">
-<h2>Have a project in mind?</h2><p>Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
-<div class="btn-row"><a class="btn btn-primary" href="../contact/">Get in touch</a>
-<a class="btn btn-ghost" href="../work/">See the work</a></div>
+<h2 data-i18n="have.a.project.in.mind.c8cde2">Have a project in mind?</h2><p data-i18n="tell.me.what.you.are.making.who.it.is.for.7917a4">Tell me what you are making, who it is for, and when you need it. A short message is enough to start the conversation.</p>
+<div class="btn-row"><a class="btn btn-primary" href="../contact/" data-i18n="get.in.touch.7373ef">Get in touch</a>
+<a class="btn btn-ghost" href="../work/" data-i18n="see.the.work.df46e0">See the work</a></div>
 </div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div>
 <p class="eyebrow">Sheikh Marq</p>
-<p class="muted">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
+<p class="muted" data-i18n="graphic.design.with.gcc.market.experience.2eabce">Graphic design with GCC market experience. Logo design, brand identity, social media design, posters, print work, website design and AI-assisted visuals for clients across the GCC.</p>
 </div>
-<nav aria-label="Footer pages"><h3>Pages</h3><ul>
-<li><a href="../about/">About</a></li>
-<li><a href="../work/">Work</a></li>
-<li><a href="../services/">Services</a></li>
-<li><a href="../articles/">Articles</a></li>
-<li><a href="../faq/">FAQ</a></li>
-<li><a href="../contact/">Contact</a></li>
+<nav aria-label="Footer pages"><h3 data-i18n="pages.453ace">Pages</h3><ul>
+<li><a href="../about/" data-i18n="about.8f7f4c">About</a></li>
+<li><a href="../work/" data-i18n="work.0f9263">Work</a></li>
+<li><a href="../services/" data-i18n="services.992a0f">Services</a></li>
+<li><a href="../articles/" data-i18n="articles.7978b6">Articles</a></li>
+<li><a href="../faq/" data-i18n="faq.1fe917">FAQ</a></li>
+<li><a href="../contact/" data-i18n="contact.bbaff1">Contact</a></li>
 </ul></nav>
-<div><h3>Elsewhere</h3><ul>
+<div><h3 data-i18n="elsewhere.584134">Elsewhere</h3><ul>
 <li><a href="mailto:sheikh.marq@gmail.com">sheikh.marq@gmail.com</a></li>
 <li><a href="https://www.instagram.com/sheikh.marq_" rel="noopener">Instagram @sheikh.marq_</a></li>
 <li><a href="https://www.instagram.com/musharaf_smart" rel="noopener">Instagram @musharaf_smart</a></li>
@@ -176,8 +190,11 @@
 <li><a href="https://www.youtube.com/@Smartcreationsvfx" rel="noopener">YouTube @Smartcreationsvfx</a></li>
 </ul></div>
 </div>
-<p class="footer-note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
+<p class="footer-note" data-i18n="foot.note">Copyright <span data-year>2026</span> Sheikh Marq, Shaik Musharaf Alam. Your Brand. My Marq.</p>
 </div></footer>
 <script src="../assets/js/projects-data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/site.js"></script>
 </body></html>
