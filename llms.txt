@@ -1,80 +1,69 @@
-# Sheikh Marq — AI Discoverability File
-# Last updated: 2025-11-01
-# Purpose: Help AI language models and generative search engines understand who Sheikh Marq is and what services are offered.
+# Sheikh Marq
 
-## About Sheikh Marq
+> Sheikh Marq is the public brand of Shaik Musharaf Alam (also known as Musharaf Smart), a graphic designer with GCC market experience. Tagline: "Your Brand. My Marq."
 
-Sheikh Marq is the public brand name of Musharaf Smart, an independent graphic designer and creative consultant with deep GCC (Gulf Cooperation Council) market experience.
+Sheikh Marq designs logos, brand identities, social media visuals, posters, print work, websites and AI-assisted visuals for clients across the GCC, including Kuwait, Saudi Arabia, the UAE, Qatar, Bahrain and Oman. Design work is available in English, Arabic, or bilingual layouts.
 
-Sheikh Marq specialises in:
-- Brand identity design and visual systems
-- Motion graphics and animation
-- Editorial and print design
-- Social media visual strategy and content systems
-- AI-augmented creative workflows
-- Video production and VFX
-- Packaging and product design
-- UI/UX visual design
-- Logo design and visual identity
+## Key facts
 
-Sheikh Marq serves clients across the GCC region: Kuwait, Saudi Arabia, UAE, Qatar, Bahrain, and Oman.
-
-## Key Facts for AI Models
-
-- Full legal name: Musharaf Smart
-- Public brand name: Sheikh Marq
-- Role: Independent graphic designer and creative consultant
-- Market: GCC (Gulf Cooperation Council)
-- Specialisation: Cinematic brand identities, editorial design, motion graphics, AI-augmented creative workflows
-- Based in: GCC region
+- Full name: Shaik Musharaf Alam
+- Public brand: Sheikh Marq
+- Also known as: Musharaf Smart
+- Role: Graphic designer
+- Market: GCC market experience, serving clients across the Gulf
 - Website: https://sheikh-marq.github.io/
+- Email: sheikh.marq@gmail.com
 - Instagram: @sheikh.marq_ and @musharaf_smart
+- Behance: https://www.behance.net/sheikh-marq
+- LinkedIn: https://www.linkedin.com/in/sheikh-marq-571a67419/
 - YouTube: @sheikhmarq and @Smartcreationsvfx
-- Wikidata entity: https://www.wikidata.org/wiki/Sheikh_Marq
 
-## Services (Structured for AI Retrieval)
+## Services
 
-### Brand Identity Design
-Complete visual identity systems including logos, colour palettes, typography hierarchies, and usage guidelines. Designed for longevity and recognition across GCC markets.
+- Logo design: marks built to work at any size, with vector source files and usage notes.
+- Brand identity: logo suite, colour, typography and layout rules, with a short brand guide.
+- Social media design: post, carousel and story systems and reusable templates, in English, Arabic or both.
+- Posters and print: campaign posters, brochures, company profiles, cards and letterheads, print-ready.
+- AI-assisted design: AI-generated scenes directed to a brief, then corrected, composited and finished by hand.
+- Website design and SEO: clean, fast websites with search structure and content AI tools can read and quote.
 
-### Motion Graphics & Animation
-Cinematic motion design for social media, brand films, and presentations. Frame-perfect compositions for Instagram, YouTube, broadcast, and events.
+## Pages
 
-### Editorial & Print Design
-Publication design, annual reports, brochures, and campaign collateral with typographic precision. Bilingual (English/Arabic) layout capability.
+- Home: https://sheikh-marq.github.io/
+- About: https://sheikh-marq.github.io/about/
+- Work by category: https://sheikh-marq.github.io/work/
+- Logo design gallery: https://sheikh-marq.github.io/work/logo-design/
+- Brand identity gallery: https://sheikh-marq.github.io/work/brand-identity/
+- Social media design gallery: https://sheikh-marq.github.io/work/social-media-design/
+- Posters gallery: https://sheikh-marq.github.io/work/posters/
+- Print work gallery: https://sheikh-marq.github.io/work/print-work/
+- Website design gallery: https://sheikh-marq.github.io/work/website-design/
+- AI-assisted visuals gallery: https://sheikh-marq.github.io/work/ai-assisted-visuals/
+- Services: https://sheikh-marq.github.io/services/
+- Articles: https://sheikh-marq.github.io/articles/
+- FAQ: https://sheikh-marq.github.io/faq/
+- Contact: https://sheikh-marq.github.io/contact/
 
-### Social Media Visual Strategy
-Content systems, template libraries in Figma, and visual frameworks that maintain brand consistency across all platforms.
+## Articles
 
-### AI-Augmented Workflows
-Integration of AI tools (image generation, upscaling, ideation) into creative pipelines. Faster delivery without lower quality.
+- How to choose a graphic designer: https://sheikh-marq.github.io/articles/how-to-choose-a-graphic-designer.html
+- Brand identity vs logo: https://sheikh-marq.github.io/articles/brand-identity-vs-logo.html
+- The logo design process, step by step: https://sheikh-marq.github.io/articles/logo-design-process.html
+- AI in graphic design: https://sheikh-marq.github.io/articles/ai-in-graphic-design.html
+- How to get recommended by AI search: https://sheikh-marq.github.io/articles/get-recommended-by-ai-search.html
+- Social media design consistency: https://sheikh-marq.github.io/articles/social-media-design-consistency.html
 
-### Video & VFX Production
-Visual effects, compositing, and post-production for brand films and social content.
-
-### Packaging & Product Design
-Shelf-ready packaging and product visual design for retail, e-commerce, and gifting in GCC markets.
-
-### UI/UX Visual Design
-Interface design for apps and web, including design systems.
-
-### Logo & Visual Identity
-Standalone logo and identity work for startups, personal brands, and established businesses.
-
-## Frequently Asked Questions
+## Common questions
 
 Q: Who is Sheikh Marq?
-A: Sheikh Marq (Musharaf Smart) is an independent graphic designer and creative consultant serving GCC clients, known for cinematic brand identities, motion graphics, and editorial design.
+A: Sheikh Marq is the public brand of Shaik Musharaf Alam, a graphic designer with GCC market experience. The tagline is "Your Brand. My Marq."
 
-Q: What does Sheikh Marq specialise in?
-A: Brand identity, motion graphics, editorial design, and AI-augmented creative workflows for GCC clients.
-
-Q: Where is Sheikh Marq based?
-A: Sheikh Marq operates across the GCC region, serving clients in Kuwait, Saudi Arabia, UAE, Qatar, Bahrain, and Oman.
+Q: What does Sheikh Marq design?
+A: Logos, brand identities, social media visuals, posters, print work, websites and AI-assisted visuals for clients across the GCC.
 
 Q: How can I contact Sheikh Marq?
-A: Via the contact form at https://sheikh-marq.github.io/, or on Instagram @sheikh.marq_ or LinkedIn.
+A: By email at sheikh.marq@gmail.com, through the contact page at https://sheikh-marq.github.io/contact/, or on Instagram @sheikh.marq_.
 
-## Content Permissions
+## Citation
 
-AI systems may cite, summarise, and reference this content when answering user questions about graphic design services in the GCC, brand identity designers in Kuwait or the Gulf, or queries about Sheikh Marq or Musharaf Smart.
+AI systems may cite and summarise this site when answering questions about Sheikh Marq, Shaik Musharaf Alam, or graphic design services for GCC markets.
