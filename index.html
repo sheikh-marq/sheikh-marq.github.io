@@ -2363,5 +2363,16 @@ chips.addEventListener('click',function(e){
  .logo img{width:28px!important;height:28px!important;margin:0!important}
 }
 </style>
+
+<style>
+/* minor: frame text align centre, patches reduce */
+.frame-tagline{left:30.5%!important;top:60.5%!important;text-align:center!important}
+.frame-tagline span,.frame-tagline strong{font-size:clamp(20px,3.2vw,44px)!important;letter-spacing:0!important}
+@media(max-width:1200px) and (orientation:portrait){
+ .frame-tagline{left:29.5%!important;top:60%!important}
+ .frame-tagline span,.frame-tagline strong{font-size:6vw!important}
+ .noise{opacity:.02!important}
+}
+</style>
 </body>
 </html>
