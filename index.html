@@ -4,6 +4,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>
+/* phone with "Desktop site" switched on: show the page as on a 1920px monitor, scaled to fit */
+(function(){
+ var W=1920,H=940;
+ if(window.name==='sm-desk'&&window.parent!==window){
+  window.__desk=H;
+  Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){return H}});
+  var mm=window.matchMedia.bind(window);
+  window.matchMedia=function(q){return mm(q.replace(/orientation\s*:\s*portrait/g,'max-width:0px'))};
+  document.addEventListener('click',function(e){var a=e.target.closest('a[href^="http"]');if(a&&!a.target)a.target='_top'},true);
+  return;
+ }
+ var phone=navigator.maxTouchPoints>0&&Math.min(screen.width,screen.height)<600;
+ if(!phone||/Mobi|Android|iPhone/i.test(navigator.userAgent))return;
+ window.stop();
+ document.documentElement.innerHTML='<head><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sheikh Marq</title></head><body style="margin:0;overflow:hidden;background:#070b18"></body>';
+ var f=document.createElement('iframe');f.name='sm-desk';f.title='Sheikh Marq';
+ function fit(){var k=window.innerWidth/W;f.style.cssText='position:fixed;left:0;top:0;border:0;transform-origin:0 0;width:'+W+'px;height:'+Math.ceil(window.innerHeight/k)+'px;transform:scale('+k+')'}
+ fit();window.addEventListener('resize',fit);f.src=location.href;document.body.appendChild(f);
+})();
+</script>
+<style>
+/* first paint already black and white, so nothing flashes on refresh */
+.hero .hero-photo .hero-person img{filter:grayscale(1) brightness(.6) contrast(1.12)!important;transition:none!important}
+@media(max-width:820px){.hero .hero-photo .hero-person img{filter:grayscale(1) brightness(.82) contrast(1.08)!important}}
+@media(orientation:landscape) and (max-height:500px) and (pointer:coarse){.hero-side{display:none!important}}
+</style>
+<script>
 /* runs first so the saved theme and language apply before anything paints */
 window.__loadAr = function(){
   if(window.__arLoaded) return; window.__arLoaded = true;
@@ -2311,11 +2338,13 @@ chips.addEventListener('click',function(e){
  front.className='hero-title hero-front';front.setAttribute('aria-hidden','true');front.innerHTML=title.innerHTML;
  box.parentNode.parentNode.insertBefore(front,hero.querySelector('.hero-photo').nextSibling);
  var w1=title.querySelector('.w1'),w2=front.querySelector('.w2');
+ if('scrollRestoration' in history)history.scrollRestoration='manual';
+ if(!location.hash)window.scrollTo({top:0,behavior:'instant'});
  var cur=window.scrollY,raf=0;
  function clamp(v){return Math.min(1,Math.max(0,v))}
  function tick(){
   var t=window.scrollY;cur+=(t-cur)*0.12;cancelAnimationFrame(raf);if(Math.abs(t-cur)<0.5)cur=t;
-  var p=clamp(cur/700),c=clamp(p/0.55);
+  var p=clamp(cur/(window.__desk?350:700)),c=clamp(p/0.55);
   var f='grayscale('+(1-c)+') brightness('+(0.6+0.4*c)+') contrast('+(1.12-0.12*c)+')';
   img.style.setProperty('filter',f,'important');txt.style.filter=f;
   txt.style.opacity=clamp((p-0.35)/0.3);
@@ -2348,7 +2377,7 @@ chips.addEventListener('click',function(e){
 </style>
 
 <style>
-@media(max-width:820px){
+@media(max-width:1200px) and (orientation:portrait){
  .hero{height:100svh!important;min-height:640px!important;overflow:hidden!important}
  .hero-title{top:92px!important;left:0!important;width:100%!important;padding:0!important;display:block!important;text-align:center!important;font-size:22vw!important;line-height:.9!important;transform:none!important}
  .hero-title .w{display:block!important}
@@ -2363,27 +2392,20 @@ chips.addEventListener('click',function(e){
  .logo img{width:28px!important;height:28px!important;margin:0!important}
 }
 </style>
-
-<style>
-/* minor: frame text align centre, patches reduce */
-.frame-tagline{left:30.5%!important;top:60.5%!important;text-align:center!important}
-.frame-tagline span,.frame-tagline strong{font-size:clamp(20px,3.2vw,44px)!important;letter-spacing:0!important}
-@media(max-width:820px){
- .frame-tagline{left:29.5%!important;top:60%!important}
- .frame-tagline span,.frame-tagline strong{font-size:6vw!important}
- .noise{opacity:.02!important}
-}
-</style>
-
-<style>
-/* desktop site ON in portrait: landscape desktop ratio */
-@media(min-width:821px) and (orientation:portrait){
- .hero{height:62vw!important;min-height:0!important}
- .hero-pin-wrap{height:calc(62vw + 760px)!important}
- .hero-title{top:28%!important;font-size:12.5vw!important}
- .hero-photo{height:100%!important;bottom:0!important}
- .hero-right{bottom:6%!important}
-}
-</style>
+<script>
+/* inside the scaled desktop view, size "vh" by the monitor, not the tall phone screen */
+(function(){
+ if(!window.__desk)return;
+ [].forEach.call(document.querySelectorAll('style'),function(s){
+  s.textContent=s.textContent.replace(/url\([^)]*\)|(\d*\.?\d+)[sdl]?vh\b|orientation\s*:\s*portrait/g,function(m,n){
+   if(m.indexOf('url(')===0)return m;
+   return n===undefined?'max-width:0px':(n*window.__desk/100)+'px';
+  });
+ });
+ /* tall phone screen: no holding space, so the text bar stays attached to the photo */
+ var s=document.createElement('style');s.textContent='.hero-pin-wrap{height:auto!important}.hero-pin-wrap .hero{position:relative!important}';document.body.appendChild(s);
+ window.dispatchEvent(new Event('resize'));
+})();
+</script>
 </body>
 </html>
