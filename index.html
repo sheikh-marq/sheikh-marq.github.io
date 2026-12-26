@@ -18,7 +18,7 @@
  var phone=navigator.maxTouchPoints>0&&Math.min(screen.width,screen.height)<600;
  if(!phone||/Mobi|Android|iPhone/i.test(navigator.userAgent))return;
  window.stop();
- document.documentElement.innerHTML='<head><title>Sheikh Marq</title></head><body style="margin:0;overflow:hidden;background:#070b18"></body>';
+ document.documentElement.innerHTML='<head><title>Sheikh Marq</title></head><body style="margin:0;overflow:hidden;background:#070b18"><script>document.addEventListener("click",function(e){var a=document.getElementById("about");if(a&&a.contains(e.target)&&!e.target.closest("a,button")){location.href="about/"}});var ab=document.getElementById("about");if(ab)ab.style.cursor="pointer";</script></body>';
  var box=document.createElement('div');box.style.cssText='position:fixed;left:0;top:0;width:100%;height:100%;overflow:hidden';
  var f=document.createElement('iframe');f.name='sm-desk';f.title='Sheikh Marq';
  function fit(){var w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;var k=w/W;
@@ -1083,7 +1083,7 @@ html[data-theme="day"] .feed-crowd img{filter:invert(1) grayscale(1) brightness(
   <div class="wrap">
     <a href="#top" class="logo" aria-label="Sheikh Marq, home"><img src="assets/img/logo.svg" alt="Sheikh Marq logo" style="width:34px;height:34px;border-radius:50%;vertical-align:middle;margin-right:10px">Sheikh Marq<span>.</span></a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="about/" data-i18n="nav.about">About</a>
       <a href="#work" data-i18n="nav.work">Work</a>
       <a href="#services" data-i18n="nav.services">Services</a>
       <a href="#articles" data-i18n="nav.articles">Articles</a>
@@ -1116,7 +1116,7 @@ html[data-theme="day"] .feed-crowd img{filter:invert(1) grayscale(1) brightness(
   </div>
 </header>
 <div class="menu" id="menu" aria-label="Menu">
-  <a href="#about" data-i18n="nav.about">About</a><a href="#work" data-i18n="nav.work">Work</a><a href="#services" data-i18n="nav.services">Services</a><a href="#articles" data-i18n="nav.articles">Articles</a><a href="#faq" data-i18n="nav.faq">FAQ</a><a href="#contact" data-i18n="nav.contact">Contact</a>
+  <a href="about/" data-i18n="nav.about">About</a><a href="#work" data-i18n="nav.work">Work</a><a href="#services" data-i18n="nav.services">Services</a><a href="#articles" data-i18n="nav.articles">Articles</a><a href="#faq" data-i18n="nav.faq">FAQ</a><a href="#contact" data-i18n="nav.contact">Contact</a>
   <small>sheikh.marq@gmail.com</small>
 </div>
 
@@ -1148,7 +1148,7 @@ html[data-theme="day"] .feed-crowd img{filter:invert(1) grayscale(1) brightness(
     </div>
   </div>
 
-  <a class="scroll-ind" href="#about" aria-label="Scroll down">
+  <a class="scroll-ind" href="about/" aria-label="Scroll down">
     <span class="si-label" data-i18n="hero.scroll">Scroll</span>
     <svg class="si-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
     <svg class="si-ch c2" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
@@ -1447,7 +1447,7 @@ html[data-theme="day"] .feed-crowd img{filter:invert(1) grayscale(1) brightness(
 
   <div class="ghost" aria-hidden="true">Sheikh Marq</div>
   <div class="wrap foot-bottom">
-    <nav aria-label="Footer"><a href="#about" data-i18n="nav.about">About</a><a href="#work" data-i18n="nav.work">Work</a><a href="#services" data-i18n="nav.services">Services</a><a href="#articles" data-i18n="nav.articles">Articles</a><a href="#faq" data-i18n="nav.faq">FAQ</a><a href="#top" data-i18n="foot.top">Back to top</a></nav>
+    <nav aria-label="Footer"><a href="about/" data-i18n="nav.about">About</a><a href="#work" data-i18n="nav.work">Work</a><a href="#services" data-i18n="nav.services">Services</a><a href="#articles" data-i18n="nav.articles">Articles</a><a href="#faq" data-i18n="nav.faq">FAQ</a><a href="#top" data-i18n="foot.top">Back to top</a></nav>
     <p class="copy" data-i18n="foot.copy">&copy; 2026 Sheikh Marq (Shaik Musharaf Alam). Personal portfolio. All rights reserved.</p>
   </div>
 </footer>
