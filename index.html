@@ -18,7 +18,7 @@
  var phone=navigator.maxTouchPoints>0&&Math.min(screen.width,screen.height)<600;
  if(!phone||/Mobi|Android|iPhone/i.test(navigator.userAgent))return;
  window.stop();
- document.documentElement.innerHTML='<head><title>Sheikh Marq</title></head><body style="margin:0;overflow:hidden;background:#070b18"><script>document.addEventListener("click",function(e){var a=document.getElementById("about");if(a&&a.contains(e.target)&&!e.target.closest("a,button")){location.href="about/"}});var ab=document.getElementById("about");if(ab)ab.style.cursor="pointer";</script></body>';
+ document.documentElement.innerHTML='<head><title>Sheikh Marq</title></head><body style="margin:0;overflow:hidden;background:#070b18"></body>';
  var box=document.createElement('div');box.style.cssText='position:fixed;left:0;top:0;width:100%;height:100%;overflow:hidden';
  var f=document.createElement('iframe');f.name='sm-desk';f.title='Sheikh Marq';
  function fit(){var w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;var k=w/W;
@@ -2518,5 +2518,5 @@ chips.addEventListener('click',function(e){
  layout();
 })();
 </script>
-</body>
+<script>document.addEventListener("click",function(e){var a=document.getElementById("about");if(a&&a.contains(e.target)&&!e.target.closest("a,button")){location.href="about/"}});var ab=document.getElementById("about");if(ab)ab.style.cursor="pointer";</script></body>
 </html>
